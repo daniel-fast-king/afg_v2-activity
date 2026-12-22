@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-22 11:15 EAT  sealed=12:30
+
+@u432b1  device=dmdfevj6bmxya1zaj  phone=251902652464  batch=1797931312  lines=3
+1.1:L2:O1:-:0jdn:67:MXYFZ85B:877:873042:TS:EX:-:-:2|13.100:1:NO:3:150:1:10240
+1.1:L2:O0:-:0jdn:68:MXYHUHY5:4016:3138654:TS:EX:-:-:2|13.100:1:4G:100:0:0:10240
+1.1:L2:A2:-:0jdn:69:MXYHVRHM:0:59021:TS:EX:-:-:2:RS|13.100:1:3G:3:750:0:10240
