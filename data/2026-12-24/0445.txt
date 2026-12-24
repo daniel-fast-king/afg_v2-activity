@@ -1,0 +1,11 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-24 04:45 EAT  sealed=05:30
+
+@0902652464  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  batch=1798077528  lines=8  uid=u432b1
+1.1:L1:A1:-:rmoh:1:MY0WX8LZ:0:21:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:1:3:0:0|12.-:-:BR:OT:-:2.0.0:-:1366:768:10:LS:Africa/Nairobi:180:en-US:147:40:4:20261222:20261222:34wi|13.-:-:3G:15:300:0
+1.1:L2:N1:-:rmoh:2:MY0WX8VT:0:354:EX:-:-:-:1
+1.1:L2:N1:-:rmoh:3:MY0WXCLB:5:4806:LB:EX:-:-:2
+1.1:L2:N1:-:rmoh:4:MY0WXF41:8:3266:SC:LB:-:-:3
+1.1:L2:S1:-:rmoh:5:MY0WXGBM:10:1569:SC:LB:-:-:3|3.-:-:-:-:-:114:100:100:DN:475:1569:9:streak:7:-:-:1:-:-:-:-:572:686
+1.1:L2:S3:-:rmoh:6:MY0WXGBN:10:1:SC:LB:-:-:3|3.-:-:-:-:-:-:100:-:-:-:-:-:-:-:-:-:1
+1.1:L2:S1:-:rmoh:7:MY0WXGZW:11:873:SC:LB:-:-:3|3.-:-:-:-:-:0:0:100:UP:475:873:9:streak:7:-:-:-:-:-:-:-:572:686
+1.1:L2:A0:-:rmoh:8:MY0WXOF1:21:9617:SC:LB:-:-:3|13.100:1:3G:15:300:0:10240
