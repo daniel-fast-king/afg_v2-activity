@@ -1,0 +1,48 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-24 06:15 EAT  sealed=07:00
+
+@0902652464  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  batch=1798082151  lines=12  uid=u432b1
+1.1:L2:A2:-:h35v:30:MY0ZODX4:0:542541:BD:EX:-:-:1:RS|13.100:1:3G:13:350:0:10240
+1.1:L2:A0:-:h35v:31:MY0ZOFDS:2:1896:BD:EX:-:-:1
+1.1:L1:A1:-:otns:1:MY0ZOFIK:0:4:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:1:4:0:0|12.-:-:BR:OT:-:2.0.0:-:1366:768:10:LS:Africa/Nairobi:180:en-US:147:40:4:20261222:20261222:34wi|13.-:-:4G:98:200:0
+1.1:L2:N1:-:otns:2:MY0ZOFIP:0:5:BD:-:-:-:1
+1.1:L2:N2:-:otns:3:MY0ZOJ2L:5:4604:HM:BD:-:-:1
+1.1:L2:S1:-:otns:4:MY0ZOLT5:8:3548:HM:BD:-:-:1|3.-:-:-:-:-:400:47:47:DN:463:3548:-:-:-:-:-:-:HE:7:-:-:633:1482
+1.1:L2:S1:-:otns:5:MY0ZOMYS:10:1499:HM:BD:-:-:1|3.-:-:-:-:-:849:100:100:DN:745:1499:-:-:-:-:-:1:BE:S:-:-:633:1482
+1.1:L2:S3:-:otns:6:MY0ZOMYS:10:0:HM:BD:-:-:1|3.-:-:-:-:-:-:100:-:-:-:-:-:-:-:-:-:1
+1.1:L2:S1:-:otns:7:MY0ZOP2B:12:2719:HM:BD:-:-:1|3.-:-:-:-:-:149:18:100:UP:708:2718:-:-:-:-:-:-:HE:7:-:-:633:1482
+1.1:L2:S1:-:otns:8:MY0ZOPOO:13:805:HM:BD:-:-:1|3.-:-:-:-:-:49:6:100:UP:527:805:-:-:-:-:-:-:HE:7:-:-:633:1482
+1.1:L2:S1:-:otns:9:MY0ZOQ9A:14:742:HM:BD:-:-:1|3.-:-:-:-:-:0:0:100:UP:256:743:-:-:-:-:-:-:HE:3:-:-:633:1482
+1.1:L2:A0:-:otns:10:MY0ZORP5:16:1867:HM:BD:-:-:1|13.100:1:4G:98:200:0:10240
+
+@0902652464  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  batch=1798082212  lines=4  uid=u432b1
+1.1:L2:A2:-:otns:11:MY0ZPYI4:0:55475:HM:BD:-:-:1:RS|13.100:1:4G:98:200:0:10240
+1.1:L2:N2:-:otns:12:MY0ZPZKE:1:1378:ST:HM:-:-:1
+1.1:L2:G1:-:otns:13:MY0ZQ0QM:3:1520:ST:HM:-:-:1|10.TH:dark:light:LT:MD:-:-:1:EN
+1.1:L2:A0:-:otns:14:MY0ZQ2TJ:6:2697:ST:HM:-:-:1|13.100:1:4G:98:200:0:10240
+
+@0902652464  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  batch=1798082308  lines=8  uid=u432b1
+1.1:L2:A2:-:otns:15:MY0ZRTXR:0:81800:ST:HM:-:-:1:RS|13.100:1:3G:13:250:0:10240
+1.1:L2:A0:-:otns:16:MY0ZRV2F:1:1464:ST:HM:-:-:1
+1.1:L1:A1:-:m9by:1:MY0ZRV72:0:2:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:1:4:0:0|12.-:-:BR:OT:-:2.0.0:-:1366:768:10:LS:Africa/Nairobi:180:en-US:147:40:4:20261222:20261222:34wi|13.-:-:3G:13:250:0
+1.1:L2:N1:-:m9by:2:MY0ZRV76:0:4:ST:-:-:-:1
+1.1:L2:G1:-:m9by:3:MY0ZRXD9:3:2811:ST:-:-:-:1|10.TH:light:dark:DK:MD:-:-:1:EN
+1.1:L2:G1:-:m9by:4:MY0ZRYHE:4:1445:ST:-:-:-:1|10.TH:dark:light:LT:MD:-:-:1:EN
+1.1:L2:G1:-:m9by:5:MY0ZRZWL:6:1843:ST:-:-:-:1|10.TH:light:dark:DK:MD:-:-:1:EN
+1.1:L2:A0:-:m9by:6:MY0ZS4HJ:12:5938:ST:-:-:-:1|13.100:1:3G:13:250:0:10240
+
+@0902652464  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  batch=1798082562  lines=15  uid=u432b1
+1.1:L2:A2:-:m9by:7:MY0ZVYU3:0:179300:ST:-:-:-:1:RS|13.100:1:3G:13:250:0:10240
+1.1:L2:A0:-:m9by:8:MY0ZVZPO:1:1137:ST:-:-:-:1
+1.1:L1:A1:-:pkgw:1:MY0ZVZUP:0:5:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:1:4:0:0|12.-:-:BR:OT:-:2.0.0:-:1366:768:10:LS:Africa/Nairobi:180:en-US:147:40:4:20261222:20261222:34wi|13.-:-:3G:13:250:0
+1.1:L2:N1:-:pkgw:2:MY0ZVZUW:0:7:ST:-:-:-:1
+1.1:L2:G1:-:pkgw:3:MY0ZW1KC:2:2212:ST:-:-:-:1|10.TH:dark:light:LT:MD:-:-:1:EN
+1.1:L2:N2:-:pkgw:4:MY0ZW2TB:4:1619:BD:ST:-:-:1
+1.1:L2:N2:-:pkgw:5:MY0ZW499:6:1870:EX:BD:-:-:1
+1.1:L2:S1:-:pkgw:6:MY0ZWB98:15:9071:EX:BD:-:-:1|3.-:-:-:-:-:100:41:41:DN:553:9070:16:streak:me:-:-:-:-:-:-:-:633:878
+1.1:L2:S1:-:pkgw:7:MY0ZWBZ2:16:930:EX:BD:-:-:1|3.-:-:-:-:-:0:0:41:UP:553:931:16:streak:me:-:-:-:-:-:-:-:633:878
+1.1:L2:S1:-:pkgw:8:MY0ZWDND:18:2171:EX:BD:-:-:1|3.-:-:-:-:-:200:82:82:DN:413:2171:14:streak:me:-:-:-:-:-:-:-:633:878
+1.1:L4:K1:-:pkgw:9:MY0ZWN03:30:12122:EX:BD:-:-:1|13.100:1:3G:13:250:0:10240
+1.1:L2:I1:-:pkgw:10:MY0ZX0V1:48:17962:AI:BD:-:-:1|7.EX
+1.1:L2:I0:-:pkgw:11:MY0ZX2KT:50:2224:AI:BD:-:-:1
+1.1:L4:K1:-:pkgw:12:MY0ZXA5P:60:9824:EX:BD:-:-:1|13.100:1:4G:98:200:0:10240
+1.1:L2:A0:-:pkgw:13:MY0ZXKRQ:74:13753:EX:BD:-:-:1|13.100:1:4G:98:200:0:10240
