@@ -1,0 +1,7 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-24 06:00 EAT  sealed=06:45
+
+@0902652464  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  batch=1798081591  lines=4  uid=u432b1
+1.1:L2:A2:-:h35v:26:MY0ZCHI7:0:324831:TS:EX:-:-:2:RS|13.100:1:3G:13:500:0:10240
+1.1:L2:N1:-:h35v:27:MY0ZCJSA:3:2955:EX:TS:-:-:1
+1.1:L2:N2:-:h35v:28:MY0ZCL0I:5:1592:BD:EX:-:-:1
+1.1:L2:A0:-:h35v:29:MY0ZCRAJ:13:8137:BD:EX:-:-:1|13.100:1:3G:13:500:0:10240
