@@ -1,0 +1,21 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-24 03:00 EAT  sealed=03:45
+
+@u432b1  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  phone=251902652464  batch=1798070803  lines=5
+1.1:L2:A0:-:gu7h:28:MY0SUGB1:4:3711:TS:EX:-:-:2|13.100:1:NO:100:0:1:10240
+1.1:L2:A2:-:gu7h:29:MY0SUXVZ:0:22786:TS:EX:-:-:2:RS|13.100:1:NO:100:0:1:10240
+1.1:L4:K1:-:gu7h:30:MY0SVD9D:20:19922:TS:EX:-:-:2|13.4:1:NO:100:0:1:10240
+1.1:L4:K1:-:gu7h:31:MY0SW0EY:50:30009:TS:EX:-:-:2|13.5:1:NO:100:0:1:10240
+1.1:L2:A0:-:gu7h:32:MY0SXJ0U:121:70772:TS:EX:-:-:2|13.7:1:NO:100:0:1:10240
+
+@u432b1  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  phone=251902652464  batch=1798071201  lines=6
+1.1:L2:O0:-:gu7h:33:MY0SY2H9:146:25215:TS:EX:-:-:2|13.7:1:4G:100:0:0:10240
+1.1:L2:O1:-:gu7h:34:MY0SY4XD:149:3172:TS:EX:-:-:2|13.7:1:NO:100:0:1:10240
+1.1:L2:O0:-:gu7h:35:MY0SY5ZE:150:1369:TS:EX:-:-:2|13.7:1:4G:100:0:0:10240
+1.1:L2:A2:-:gu7h:36:MY0T614U:0:366964:TS:EX:-:-:2:RS|13.7:1:3G:9:350:0:10240
+1.1:L4:K1:-:gu7h:37:MY0T6162:0:44:TS:EX:-:-:2|13.7:1:3G:9:350:0:10240
+1.1:L2:A0:-:gu7h:38:MY0T62TB:2:2133:TS:EX:-:-:2|13.16:1:3G:9:350:0:10240
+
+@u432b1  name="Daniel gebrehiwet"  nickname="Calm Heron 60"  campus="Main"  tg=7171094581  device=dmdfevj6bmxya1zaj  phone=251902652464  batch=1798071215  lines=3
+1.1:L2:A2:-:gu7h:39:MY0T67UM:0:6527:TS:EX:-:-:2:RS|13.16:1:3G:9:350:0:10240
+1.1:L4:K1:-:gu7h:40:MY0T6AXA:4:3984:TS:EX:-:-:2|13.16:1:3G:9:350:0:10240
+1.1:L2:A0:-:gu7h:41:MY0T6DCV:7:3153:TS:EX:-:-:2
