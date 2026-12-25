@@ -1,0 +1,15 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-25 02:30 EAT  sealed=03:15
+
+@0902652464  name="dani gere"  nickname="Calm Cheetah 74"  campus="Main"  tg=7171094581  device=dwlfuo7y2mxydbhva  batch=1798155593  lines=5  uid=udd1a4
+1.1:L1:A1:-:im85:1:MY27CQE8:0:2:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:0:0:0:0|12.-:-:BR:OT:-:2.0.0:-:1366:768:10:LS:Africa/Nairobi:180:en-US:147:40:4:20261222:20261222:34wi|13.-:-:4G:18:200:0
+1.1:L2:N1:-:im85:2:MY27CQEB:0:3:LG:-:-:-:1
+1.1:L4:K1:-:im85:3:MY27DDJZ:30:30012:LG:-:-:-:1|13.100:1:4G:18:200:0:285660
+1.1:L2:N1:-:im85:4:MY27DU64:52:21533:HM:LG:-:-:1
+1.1:L2:A0:-:im85:5:MY27EVWU:100:48914:HM:LG:-:-:1|13.100:1:4G:18:200:0:285660
+
+@0902652464  name="dani gere"  nickname="Calm Cheetah 74"  campus="Main"  tg=7171094581  device=dwlfuo7y2mxydbhva  batch=1798155607  lines=5  uid=udd1a4
+1.1:L2:A2:-:im85:6:MY27F2FV:0:8461:HM:LG:-:-:1:RS|13.100:1:3G:13:300:0:285660
+1.1:L2:A0:-:im85:7:MY27F3R5:2:1702:HM:LG:-:-:1
+1.1:L1:A1:-:dhgx:1:MY27F3VS:0:2:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:0:0:0:0|12.-:-:BR:OT:-:2.0.0:-:1366:768:10:LS:Africa/Nairobi:180:en-US:147:40:4:20261222:20261222:34wi|13.-:-:3G:13:300:0
+1.1:L2:N1:-:dhgx:2:MY27F3VW:0:4:HM:-:-:-:1
+1.1:L2:A0:-:dhgx:3:MY27F6HG:3:3368:HM:-:-:-:1|13.100:1:3G:13:300:0:285660
