@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-25 03:45 EAT  sealed=04:30
+
+@0902652464  name="dani gere"  nickname="Calm Cheetah 74"  campus="Main"  tg=7171094581  device=dwlfuo7y2mxydbhva  batch=1798160685  lines=3  uid=udd1a4
+1.1:L2:A2:-:bvpv:17:MY29UNEQ:0:375610:SN:-:-:-:4:RS|13.100:1:4G:98:0:0:285660
+1.1:L2:A0:-:bvpv:18:MY29UPRZ:3:3069:SN:-:-:-:4|13.100:1:4G:98:0:0:285660
+1.1:L2:A2:-:bvpv:19:MY2AG0MU:0:993847:SN:-:-:-:4:RS|13.100:1:4G:98:0:0:285660
