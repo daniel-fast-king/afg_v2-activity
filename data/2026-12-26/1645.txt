@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-26 16:45 EAT  sealed=17:30
+
+@0990548923  name="Amir hk"  nickname="Swift Cheetah 96"  campus="Main"  tg=8274533222  device=dzw8rl4jcmy4hj7od  batch=1798293563  lines=3  uid=u74c51
+1.1:L4:K1:-:rx19:1:MY4HJO73:28:90021:LG:LG:-:-:1|13.25:0:4G:100:0:0:10240
+1.1:L2:N1:-:rx19:2:MY4HK0SS:45:16333:MT:LG:-:-:1
+1.1:L2:A0:-:rx19:3:MY4HK2CE:47:2002:LG:LG:-:-:1|13.25:0:4G:100:0:0:10240
