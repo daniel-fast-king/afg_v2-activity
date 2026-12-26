@@ -1,0 +1,23 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-26 12:30 EAT  sealed=13:15
+
+@0799453999  name="Derara Mitiku"  nickname="Bold Leopard 63"  campus="Abaya"  tg=7621959582  device=ds5okz1mamy48e4kr  batch=1798278202  lines=6  uid=ue0a23
+1.1:L2:N1:-:k4ce:1:MY48DHVV:23:22974:LG:WL:-:-:1
+1.1:L4:K1:-:k4ce:2:MY48DNBF:30:7040:LG:WL:-:-:1|13.50:0:4G:93:0:0:10240
+1.1:L2:N1:-:k4ce:3:MY48ECZI:63:33267:MT:LG:-:-:1
+1.1:L2:N1:-:k4ce:4:MY48EG86:67:4200:MT:LG:-:-:1
+1.1:L2:N1:-:k4ce:5:MY48ESBD:83:15667:MT:LG:-:-:1
+1.1:L2:A0:-:k4ce:6:MY48ET9P:84:1236:LG:LG:-:-:1|13.50:0:4G:93:0:0:10240
+
+@0799453999  name="Derara Mitiku"  nickname="Bold Leopard 63"  campus="Abaya"  tg=7621959582  device=ds5okz1mamy48e4kr  batch=1798278251  lines=5  uid=ue0a23
+1.1:L2:A2:-:k4ce:7:MY48EVYH:0:3484:LG:LG:-:-:1:RS|13.50:0:4G:93:0:0:10240
+1.1:L2:A0:-:k4ce:8:MY48EYY6:4:3877:LG:LG:-:-:1|13.50:0:4G:93:0:0:10240
+1.1:L2:A2:-:k4ce:9:MY48FQ8J:0:35365:LG:LG:-:-:1:RS|13.50:0:4G:93:0:0:10240
+1.1:L2:N1:-:k4ce:10:MY48FTZ6:5:4847:MT:LG:-:-:1
+1.1:L2:A0:-:k4ce:11:MY48FUY3:6:1257:LG:LG:-:-:1|13.50:0:4G:93:0:0:10240
+
+@0799453999  name="Derara Mitiku"  nickname="Bold Leopard 63"  campus="Abaya"  tg=7621959582  device=ds5okz1mamy48e4kr  batch=1798278358  lines=5  uid=ue0a23
+1.1:L2:A2:-:k4ce:12:MY48FWN4:0:2197:LG:LG:-:-:1:RS|13.50:0:4G:93:0:0:10240
+1.1:L2:A0:-:k4ce:13:MY48FXXU:2:1682:LG:LG:-:-:1|13.50:0:4G:93:0:0:10240
+1.1:L2:A2:-:k4ce:14:MY48I2C6:0:99012:LG:LG:-:-:1:RS|13.50:0:4G:93:0:0:10240
+1.1:L4:K1:-:k4ce:15:MY48I5CQ:4:3908:LG:LG:-:-:1|13.49:0:4G:93:0:0:10240
+1.1:L2:A0:-:k4ce:16:MY48I5PG:4:458:LG:LG:-:-:1|13.49:0:4G:93:0:0:10240
