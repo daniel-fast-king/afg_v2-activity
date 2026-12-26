@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-26 18:00 EAT  sealed=00:45
+
+@0934630235  name="Abraham Abebe"  nickname="Bold Hippo 50"  campus="Abaya"  tg=1454593215  device=dhe6w60lemy4ihmeo  batch=1798299218  lines=3  uid=u03a74
+1.1:L2:A2:-:pgdn:309:MY4JW78M:0:26806:TS:EX:-:-:2:RS|13.12:0:4G:100:0:0:10240
+1.1:L2:A0:-:pgdn:310:MY4JWE4F:9:8921:TS:EX:-:-:2|13.11:0:4G:100:0:0:10240
+1.1:L2:A2:-:pgdn:311:MY4KX949:0:1719786:TS:EX:-:-:2:RS|13.11:0:4G:100:0:0:10240
