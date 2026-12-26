@@ -1,0 +1,5 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-25 05:00 EAT  sealed=03:00
+
+@0910542289  name="daniel is"  nickname="Sunny Gazelle 39"  campus="Main"  tg=6404785805  device=dwlfuo7y2mxydbhva  batch=1798219941  lines=2  uid=uaacbf
+1.1:L2:O1:-:dv2s:62:MY2CRCV6:1635:1630785:SN:SC:-:-:4|13.100:1:NO:20:200:1:285660
+1.1:L2:A2:-:dv2s:63:MY39Q2WQ:0:55367768:SN:SC:-:-:4:RS|13.100:1:NO:100:0:1:285660

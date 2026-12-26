@@ -1,0 +1,9 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-25 20:30 EAT  sealed=03:00
+
+@0910542289  name="daniel is"  nickname="Sunny Gazelle 39"  campus="Main"  tg=6404785805  device=dwlfuo7y2mxydbhva  batch=1798242079  lines=6  uid=uaacbf
+1.1:L4:K1:-:dv2s:64:MY39Q2XK:0:30:SN:SC:-:-:4|13.100:1:NO:100:0:1:285660
+1.1:L2:A0:-:dv2s:65:MY39Q5AR:3:3067:SN:SC:-:-:4
+1.1:L1:A1:-:xql6:1:MY3MVXLK:0:28:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:0:0:0:20|12.-:-:BR:OT:-:2.0.0:-:1366:768:10:LS:Africa/Nairobi:180:en-US:147:40:4:20261222:20261222:34wi|13.-:-:4G:17:250:0
+1.1:L2:N1:-:xql6:2:MY3MVXLW:0:12:SN:-:-:-:4|3.MA3:60|4.-:-:-:-:-:-:-:-:-:-:-:-:-:3:20261222|6.-:-:-:MA:3
+1.1:L2:N1:-:xql6:3:MY3MW0KP:4:3845:LG:SN:-:-:1
+1.1:L4:K1:-:xql6:4:MY3MWKQ8:30:26119:LG:SN:-:-:1|13.27:1:3G:17:250:0:285660
