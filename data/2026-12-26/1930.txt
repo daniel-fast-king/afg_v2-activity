@@ -1,0 +1,42 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-26 19:30 EAT  sealed=20:15
+
+@0927167247  name="Abcd efge"  nickname="Noble Falcon 18"  campus="Abaya"  tg=7110381201  device=dc0f487z7my4n6nxw  batch=1798303074  lines=13  uid=u646d3
+1.1:L2:A0:-:cayv:1:MY4N6T7R:30:254138:LG:LG:-:-:1|13.68:0:WF:90:0:0:10240
+1.1:L2:A2:-:cayv:2:MY4N6VJG:0:3013:LG:LG:-:-:1:RS|13.68:0:WF:90:0:0:10240
+1.1:L2:N1:-:cayv:3:MY4N7381:10:9957:HM:LG:-:-:1
+1.1:L4:K1:-:cayv:4:MY4N75H3:13:2918:HM:LG:-:-:1|13.68:0:WF:90:0:0:10240
+1.1:L2:S1:-:cayv:5:MY4N75VA:13:511:HM:LG:-:-:1|3.-:-:-:-:-:133:27:27:DN:129:3408:-:-:-:-:-:-:HE:F:-:-:1043:1535
+1.1:L2:S1:-:cayv:6:MY4N77H4:15:2082:HM:LG:-:-:1|3.-:-:-:-:-:0:0:27:UP:140:2103:-:-:-:-:-:-:HE:7:-:-:1043:1535
+1.1:L2:S1:-:cayv:7:MY4N78TL:17:1745:HM:LG:-:-:1|3.-:-:-:-:-:492:100:100:DN:711:1745:-:-:-:-:-:1:HE:V:-:-:1043:1535
+1.1:L2:S3:-:cayv:8:MY4N78TM:17:1:HM:LG:-:-:1|3.-:-:-:-:-:-:100:-:-:-:-:-:-:-:-:-:1
+1.1:L2:N2:-:cayv:9:MY4N79T4:18:1278:BD:HM:-:-:1
+1.1:L2:N2:-:cayv:10:MY4N7BS0:21:2552:HM:BD:-:-:1
+1.1:L2:N2:-:cayv:11:MY4N7DFZ:23:2159:ST:HM:-:-:1
+1.1:L2:G1:-:cayv:12:MY4N7EXV:25:1940:ST:HM:-:-:1|10.TH:light:dark:DK:MD:-:-:1:EN
+1.1:L2:A0:-:cayv:13:MY4N7X1V:49:23472:ST:HM:-:-:1|13.68:0:WF:90:0:0:10240
+
+@0927167247  name="Abcd efge"  nickname="Noble Falcon 18"  campus="Abaya"  tg=7110381201  device=dc0f487z7my4n6nxw  batch=1798303119  lines=4  uid=u646d3
+1.1:L2:A2:-:cayv:14:MY4N8FGG:0:23853:ST:HM:-:-:1:RS|13.68:0:WF:90:0:0:10240
+1.1:L2:N2:-:cayv:15:MY4N8HH3:3:2615:EX:ST:-:-:1
+1.1:L2:N1:-:cayv:16:MY4N8K41:6:3418:TS:EX:-:-:2
+1.1:L2:A0:-:cayv:17:MY4N8VQ3:21:15050:TS:EX:-:-:2|13.68:0:WF:90:0:0:10240
+
+@0927167247  name="Abcd efge"  nickname="Noble Falcon 18"  campus="Abaya"  tg=7110381201  device=dc0f487z7my4n6nxw  batch=1798303150  lines=3  uid=u646d3
+1.1:L2:A2:-:cayv:18:MY4N8YOS:0:3841:TS:EX:-:-:2:RS|13.68:0:WF:90:0:0:10240
+1.1:L4:K1:-:cayv:19:MY4N9II5:26:25681:TS:EX:-:-:2|13.67:0:WF:90:0:0:10240
+1.1:L2:A0:-:cayv:20:MY4N9JAT:27:1032:TS:EX:-:-:2|13.67:0:WF:90:0:0:10240
+
+@0902652464  name="dani gere"  nickname="Calm Cheetah 74"  campus="Main"  tg=7171094581  device=de7qab8f0my44q82o  batch=1798303457  lines=13  uid=udd1a4
+1.1:L1:A1:-:esvh:1:MY4NF735:1:548:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:4:1:2:8|12.-:SM-J701F:WV:AN:9:2.0.0:-:450:800:16:PT:Africa/Addis_Ababa:180:en-US:101:20:8:20261226:20261226:1w02|13.-:-:4G:100:0:0
+1.1:L2:N1:-:esvh:2:MY4NF78G:1:191:LB:-:-:-:2
+1.1:L2:N1:-:esvh:3:MY4NFAN8:5:4420:HM:LB:-:-:1
+1.1:L2:N2:-:esvh:4:MY4NFCNZ:8:2619:BD:HM:-:-:1
+1.1:L4:K1:-:esvh:5:MY4NFTUF:30:22264:BD:HM:-:-:1|13.88:0:4G:100:0:0:6695
+1.1:L2:N1:-:esvh:6:MY4NFVI7:32:2152:SP:BD:-:-:2|9.-:-:68:-:-:-:-:1
+1.1:L2:S1:-:esvh:7:MY4NFZMP:38:5346:SP:BD:-:-:2|3.-:-:-:-:-:303:41:41:DN:471:5342:6:streak:streak:-:-:-:-:-:-:-:718:1457
+1.1:L2:R1:-:esvh:8:MY4NG0JO:39:1187:SP:BD:-:-:2|9.-:-:98:30
+1.1:L2:N1:-:esvh:9:MY4NG0LJ:39:67:MG:SP:-:-:2
+1.1:L2:R4:-:esvh:10:MY4NG0LN:39:4:SP:SP:-:-:2|9.-:-:-:-:-:-:-:-:1
+1.1:L2:R1:-:esvh:11:MY4NG453:43:4588:SP:SP:-:-:2|9.-:-:118:20
+1.1:L2:R4:-:esvh:12:MY4NG47R:43:96:SP:SP:-:-:2|9.-:-:-:-:-:-:-:-:1
+1.1:L2:A0:-:esvh:13:MY4NG4GI:44:315:SP:SP:-:-:2|13.87:0:4G:100:0:0:6695
