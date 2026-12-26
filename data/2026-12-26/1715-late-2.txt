@@ -1,0 +1,18 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-26 17:15 EAT  sealed=00:15  late=2
+
+@0934630235  name="Abraham Abebe"  nickname="Bold Hippo 50"  campus="Abaya"  tg=1454593215  device=dhe6w60lemy4ihmeo  batch=1798295129  lines=7  uid=u03a74
+1.1:L2:N1:-:pgdn:1:MY4IGQ7V:10:9525:LG:WL:-:-:1
+1.1:L2:A0:-:pgdn:2:MY4IGZXQ:22:12595:LG:WL:-:-:1|13.15:0:4G:100:0:0:10240
+1.1:L2:A2:-:pgdn:3:MY4IHFLC:0:20290:LG:WL:-:-:1:RS|13.15:0:4G:100:0:0:10240
+1.1:L2:S1:-:pgdn:4:MY4IHKCR:6:6171:LG:WL:-:-:1|3.-:-:-:-:-:146:100:100:DN:983:39056:2:forgot:reg:-:-:1:-:-:-:-:465:610
+1.1:L2:S3:-:pgdn:5:MY4IHKCS:6:1:LG:WL:-:-:1|3.-:-:-:-:-:-:100:-:-:-:-:-:-:-:-:-:1
+1.1:L2:N1:-:pgdn:6:MY4IHKM9:7:341:MT:LG:-:-:1
+1.1:L2:A0:-:pgdn:7:MY4IHME7:9:2302:LG:LG:-:-:1|13.15:0:4G:100:0:0:10240
+
+@0934630235  name="Abraham Abebe"  nickname="Bold Hippo 50"  campus="Abaya"  tg=1454593215  device=dhe6w60lemy4ihmeo  batch=1798295169  lines=6  uid=u03a74
+1.1:L2:A2:-:pgdn:8:MY4IID2I:0:34571:LG:LG:-:-:1:RS|13.15:0:4G:100:0:0:10240
+1.1:L2:O1:-:pgdn:9:MY4IIDVI:1:1044:LG:LG:-:-:1|13.15:0:NO:100:0:1:10240
+1.1:L2:N1:-:pgdn:10:MY4IIEXB:2:1361:MT:LG:-:-:1
+1.1:L2:O0:-:pgdn:11:MY4IIF21:3:170:LG:LG:-:-:1|13.15:0:4G:100:0:0:10240
+1.1:L4:K1:-:pgdn:12:MY4IIGBI:4:1637:LG:LG:-:-:1|13.15:0:4G:100:0:0:10240
+1.1:L2:A0:-:pgdn:13:MY4IIH8J:5:1189:LG:LG:-:-:1|13.15:0:4G:100:0:0:10240
