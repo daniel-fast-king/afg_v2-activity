@@ -1,0 +1,7 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-27 08:00 EAT  sealed=08:45
+
+@0975743535  name="Biruk Zena"  nickname="Lucky Gazelle 95"  campus="Kulfo"  tg=7257037706  device=dl17tyl60my5e5dao  batch=1798348305  lines=4  uid=u9da99
+1.1:L2:A0:-:88z7:1:MY5E4M59:7:6703:WL:-:-:-:1|13.85:0:NO:100:0:1:10240
+1.1:L2:A2:-:88z7:2:MY5E55FE:0:24989:WL:-:-:-:1:RS|13.85:0:NO:100:0:1:10240
+1.1:L2:N1:-:88z7:3:MY5E5ASP:7:6959:LG:WL:-:-:1
+1.1:L2:A0:-:88z7:4:MY5E5DA3:10:3218:LG:WL:-:-:1|13.85:0:NO:100:0:1:10240
