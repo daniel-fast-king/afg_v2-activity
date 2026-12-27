@@ -1,0 +1,12 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-27 14:00 EAT  sealed=17:45  late=1
+
+@0716228850  name="Firaol Alemayehu"  nickname="Brave Lion 35"  campus="Main"  tg=8455011402  device=dxva8s5ptmy5qwrv3  batch=1798369746  lines=4  uid=u57a47
+1.1:L2:N1:-:idjm:1:MY5QWGY2:11:11108:LG:WL:-:-:1
+1.1:L2:A0:-:idjm:2:MY5QWU4P:28:17087:LG:WL:-:-:1|13.59:0:4G:100:0:0:10240
+1.1:L2:A2:-:idjm:3:MY5QWW3H:0:2548:LG:WL:-:-:1:RS|13.59:0:4G:100:0:0:10240
+1.1:L2:A0:-:idjm:4:MY5QWXJG:2:1871:LG:WL:-:-:1|13.59:0:4G:100:0:0:10240
+
+@0716228850  name="Firaol Alemayehu"  nickname="Brave Lion 35"  campus="Main"  tg=8455011402  device=dxva8s5ptmy5qwrv3  batch=1798369760  lines=3  uid=u57a47
+1.1:L2:A2:-:idjm:5:MY5QWZCU:0:2354:LG:WL:-:-:1:RS|13.59:0:4G:100:0:0:10240
+1.1:L2:N1:-:idjm:6:MY5QX5O2:8:8180:MT:LG:-:-:1
+1.1:L2:A0:-:idjm:7:MY5QX8DD:12:3503:LG:LG:-:-:1|13.59:0:4G:100:0:0:10240
