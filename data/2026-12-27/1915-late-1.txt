@@ -1,0 +1,9 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-27 19:15 EAT  sealed=20:30  late=1
+
+@0951708144  name="Betelhem Demrew"  nickname="Clever Lion 49"  campus="Chamo"  tg=9000907915  device=dgn787t46my61ws62  batch=1798388221  lines=6  uid=u1824f
+1.1:L2:N1:-:4afv:1:MY61WCQ0:19:18944:LG:WL:-:-:1
+1.1:L2:S1:-:4afv:2:MY61WL4Y:30:10906:LG:WL:-:-:1|3.-:-:-:-:-:97:59:59:DN:430:10904:2:forgot:reg:-:-:-:-:-:-:-:446:609
+1.1:L4:K1:-:4afv:3:MY61WL9I:30:164:LG:WL:-:-:1|13.43:0:4G:100:0:0:10240
+1.1:L2:S1:-:4afv:4:MY61WR4R:38:7605:LG:WL:-:-:1|3.-:-:-:-:-:0:0:59:UP:988:7770:2:forgot:reg:-:-:-:-:-:-:-:720:720
+1.1:L2:N1:-:4afv:5:MY61WURJ:42:4708:MT:LG:-:-:1
+1.1:L2:A0:-:4afv:6:MY61WWVN:45:2740:LG:LG:-:-:1|13.43:0:4G:100:0:0:10240
