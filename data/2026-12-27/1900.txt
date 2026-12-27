@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-27 19:00 EAT  sealed=19:45
+
+@0922571572  name="Saron Moges"  nickname="Lucky Eagle 73"  campus="Abaya"  tg=6739480921  device=dduvde5jxmy4ifkqa  batch=1798388305  lines=3  uid=u83305
+1.1:L2:A2:-:zvac:71:MY61B0PJ:0:10941:SN:SC:-:-:4:RS|13.98:0:WF:100:0:0:10240
+1.1:L2:A0:-:zvac:72:MY61BOA1:31:30546:SN:SC:-:-:4|13.98:0:WF:100:0:0:10240
+1.1:L2:A2:-:zvac:73:MY61YPQP:0:1074984:SN:SC:-:-:4:RS|13.98:0:WF:100:0:0:10240
