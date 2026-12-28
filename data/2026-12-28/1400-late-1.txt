@@ -1,0 +1,9 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-28 14:00 EAT  sealed=19:15  late=1
+
+@0993281019  name="Endashawu Samuel"  nickname="Bold Lion 90"  campus="Abaya"  tg=8652870384  device=dxq7wq2gkmy4bag71  batch=1798474016  lines=6  uid=u970fd
+1.1:L2:A2:-:icgz:15:MY76GZK1:0:227530:LG:LG:-:-:1:RS|13.36:0:4G:100:0:0:30632
+1.1:L2:A0:-:icgz:16:MY76H3VO:6:5603:LG:LG:-:-:1|13.36:0:4G:100:0:0:30632
+1.1:L1:A1:-:yhh4:1:MY7GZNO7:0:73:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:0:0:0:0|12.-:TECNO KL4:WV:AN:14:2.0.0:-:360:800:20:PT:Africa/Addis_Ababa:180:en-US:124:20:8:20261226:20261226:xbrn|13.-:-:4G:100:0:0
+1.1:L2:N1:-:yhh4:2:MY7GZNOH:0:10:LG:-:-:-:1
+1.1:L2:N1:-:yhh4:3:MY7GZR3L:5:4432:MT:LG:-:-:1
+1.1:L2:A0:-:yhh4:4:MY7GZSHE:6:1793:LG:LG:-:-:1|13.27:0:4G:100:0:0:30632
