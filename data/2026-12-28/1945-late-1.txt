@@ -1,0 +1,41 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-28 19:45 EAT  sealed=20:45  late=1
+
+@0923771347  name="Ngusu Solomon"  nickname="Bright Falcon 53"  campus="Abaya"  tg=7677848421  device=d5224xcg8my6uj0h5  batch=1798476744  lines=3  uid=u04d63
+1.1:L2:A2:-:abkn:29:MY7IM18C:0:48801:SN:SC:-:-:4:RS|13.57:0:4G:100:0:0:10240
+1.1:L2:P1:-:abkn:30:MY7IM842:9:8918:SN:SC:-:-:4|3.LO5:7:43:c2.2:-:-:14:20:-:-:70631:11:map.1:c2.2:1:-:-:-:-:-:PG:-:-:MY7IM841:70631|4.-:-:10:23
+1.1:L2:A0:-:abkn:31:MY7IM92H:10:1239:SN:SC:-:-:4|13.57:0:4G:100:0:0:10240
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798476682  lines=4  uid=u3757f
+1.1:L2:A2:-:86b0:5:MY7IJF4H:0:239288:LG:LG:-:-:1:RS|13.86:0:4G:93:0:0:10240
+1.1:L4:K1:-:86b0:6:MY7IJF56:0:25:LG:LG:-:-:1|13.86:0:4G:93:0:0:10240
+1.1:L2:S1:-:86b0:7:MY7IKV4Y:67:67384:LG:LG:-:-:1|3.-:-:-:-:-:104:52:52:DN:235:310708:1:forgot:forgot:-:-:-:-:-:-:-:437:637
+1.1:L2:A0:-:86b0:8:MY7IKXNG:71:3258:LG:LG:-:-:1|13.86:0:4G:93:0:0:10240
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798476755  lines=5  uid=u3757f
+1.1:L2:A2:-:86b0:9:MY7ILIGH:0:26965:LG:LG:-:-:1:RS|13.86:0:4G:93:0:0:10240
+1.1:L4:K1:-:86b0:10:MY7ILWZO:19:18835:LG:LG:-:-:1|13.85:0:4G:93:0:0:10240
+1.1:L2:S1:-:86b0:11:MY7IMDJ1:40:21433:LG:LG:-:-:1|3.-:-:-:-:-:186:93:93:DN:306:70494:2:forgot:reg:-:-:-:-:-:-:-:437:637
+1.1:L2:N1:-:86b0:12:MY7IMFYE:43:3145:MT:LG:-:-:1
+1.1:L2:A0:-:86b0:13:MY7IMI29:46:2731:LG:LG:-:-:1|13.85:0:4G:93:0:0:10240
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798476882  lines=4  uid=u3757f
+1.1:L2:A2:-:86b0:14:MY7INZ1T:0:68672:LG:LG:-:-:1:RS|13.85:0:4G:93:0:0:10240
+1.1:L2:A0:-:86b0:15:MY7IOO8M:33:32645:LG:LG:-:-:1|13.85:0:4G:93:0:0:10240
+1.1:L2:A2:-:86b0:16:MY7IOY5C:0:12842:LG:LG:-:-:1:RS|13.85:0:4G:93:0:0:10240
+1.1:L2:A0:-:86b0:17:MY7IP852:13:12950:LG:LG:-:-:1|13.85:0:4G:93:0:0:10240
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798476958  lines=3  uid=u3757f
+1.1:L2:A2:-:86b0:18:MY7IPSTS:0:26810:LG:LG:-:-:1:RS|13.85:0:4G:93:0:0:10240
+1.1:L2:N1:-:86b0:19:MY7IQSX1:47:46773:MT:LG:-:-:1
+1.1:L2:A0:-:86b0:20:MY7IQUO0:49:2267:LG:LG:-:-:1|13.85:0:4G:93:0:0:10240
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798476984  lines=3  uid=u3757f
+1.1:L2:A2:-:86b0:21:MY7IRBKS:0:21916:LG:LG:-:-:1:RS|13.85:0:4G:93:0:0:10240
+1.1:L2:N1:-:86b0:22:MY7IRD1W:2:1912:MT:LG:-:-:1
+1.1:L2:A0:-:86b0:23:MY7IRETG:4:2288:LG:LG:-:-:1|13.85:0:4G:93:0:0:10240
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798477162  lines=4  uid=u3757f
+1.1:L2:A2:-:86b0:24:MY7ITB72:0:88618:LG:LG:-:-:1:RS|13.85:0:4G:93:0:0:10240
+1.1:L2:A0:-:86b0:25:MY7IUKN9:59:58903:LG:LG:-:-:1|13.85:0:4G:93:0:0:10240
+1.1:L2:A2:-:86b0:26:MY7IV450:0:25263:LG:LG:-:-:1:RS|13.85:0:4G:93:0:0:10240
+1.1:L2:A0:-:86b0:27:MY7IV83R:5:5139:LG:LG:-:-:1|13.85:0:4G:93:0:0:10240
