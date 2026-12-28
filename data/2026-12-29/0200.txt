@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 02:00 EAT  sealed=02:45
+
+@0799453999  name="Derara Mitiku"  nickname="Bold Leopard 63"  campus="Abaya"  tg=7621959582  device=ds5okz1mamy48e4kr  batch=1798498860  lines=3  uid=ue0a23
+1.1:L2:A2:-:6gd9:6:MY7VS6JD:0:225567:PC:EX:-:-:3:RS|13.55:0:NO:90:0:1:10240
+1.1:L2:O0:-:6gd9:7:MY7VS8LP:3:2676:PC:EX:-:-:3|13.55:0:4G:90:0:0:10240
+1.1:L2:A0:-:6gd9:8:MY7VSADS:5:2307:PC:EX:-:-:3|13.55:0:4G:90:0:0:10240
