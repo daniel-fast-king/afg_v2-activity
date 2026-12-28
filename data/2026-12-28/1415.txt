@@ -1,0 +1,7 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-28 14:15 EAT  sealed=15:00
+
+@0972596442  name="Selamawit Abraham"  nickname="Brave Ibex 34"  campus="Main"  tg=8965466993  device=dzlniaa9smy4icb29  batch=1798456593  lines=4  uid=u5ae26
+1.1:L2:A2:-:n1am:51:MY76MA0U:0:6570:SP:SK:-:-:3:RS|13.97:0:4G:100:0:0:10240
+1.1:L2:R1:-:n1am:52:MY76MBD4:2:1738:SP:SK:-:-:3|9.-:-:30:20
+1.1:L2:R4:-:n1am:53:MY76MBDU:2:26:SP:SK:-:-:3|9.-:-:-:-:-:-:-:-:1
+1.1:L2:A0:-:n1am:54:MY76MCI6:3:1452:SP:SK:-:-:3|13.97:0:4G:100:0:0:10240
