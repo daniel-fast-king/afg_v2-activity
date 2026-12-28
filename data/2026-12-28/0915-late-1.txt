@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-28 09:15 EAT  sealed=10:45  late=1
+
+@0985738263  name="Ayida Ridwan"  nickname="Keen Zebra 40"  campus="Abaya"  tg=6809859871  device=de8v16n1rmy65swun  batch=1798443688  lines=3  uid=uc3f5d
+1.1:L2:A2:-:aypl:90:MY6WA4YP:0:138890:SN:SC:-:-:4:RS|13.44:0:NO:100:0:1:10240
+1.1:L2:A0:-:aypl:91:MY6WA6Q1:2:2280:SN:SC:-:-:4|13.44:0:NO:100:0:1:10240
+1.1:L2:A2:-:aypl:92:MY6YXQS2:0:4458313:SN:SC:-:-:4:RS|13.44:0:4G:100:0:0:10240
