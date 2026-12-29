@@ -1,0 +1,7 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-28 13:00 EAT  sealed=01:15  late=1
+
+@0970355764  name="Lem An"  nickname="Keen Heron 78"  campus="Main"  tg=7167240202  device=d00qymfswmy73wiaq  batch=1798452041  lines=4  uid=u69bf2
+1.1:L2:N1:-:40k3:1:MY73W5A7:10:10089:LG:WL:-:-:1
+1.1:L4:K1:-:40k3:2:MY73WKO8:30:19945:LG:WL:-:-:1|13.26:0:4G:91:0:0:10240
+1.1:L2:N1:-:40k3:3:MY73WOMJ:35:5123:MT:LG:-:-:1
+1.1:L2:A0:-:40k3:4:MY73WSEI:40:4895:LG:LG:-:-:1|13.26:0:4G:91:0:0:10240
