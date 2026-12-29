@@ -1,0 +1,13 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 02:45 EAT  sealed=16:15  late=1
+
+@0799453999  name="Derara Mitiku"  nickname="Bold Leopard 63"  campus="Abaya"  tg=7621959582  device=ds5okz1mamy48e4kr  batch=1798502265  lines=4  uid=ue0a23
+1.1:L2:O1:-:868q:54:MY7XQAY7:258:63308:PC:EX:-:-:3|13.52:0:NO:100:0:1:10240
+1.1:L2:A2:-:868q:55:MY7XSZIG:0:125145:PC:EX:-:-:3:RS|13.52:0:NO:100:0:1:10240
+1.1:L2:O0:-:868q:56:MY7XT5LX:8:7901:PC:EX:-:-:3|13.51:0:WF:100:0:0:10240
+1.1:L2:A0:-:868q:57:MY7XT9F9:13:4944:PC:EX:-:-:3|13.51:0:WF:100:0:0:10240
+
+@0799453999  name="Derara Mitiku"  nickname="Bold Leopard 63"  campus="Abaya"  tg=7621959582  device=ds5okz1mamy48e4kr  batch=1798533992  lines=4  uid=ue0a23
+1.1:L2:O1:-:868q:58:MY7XTR0O:36:22803:PC:EX:-:-:3|13.51:0:NO:100:0:1:10240
+1.1:L1:A1:-:fyfi:1:MY8GP8DQ:0:118:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:15:1:1:3|12.-:SM-A145F:WV:AN:15:2.0.0:-:384:857:28:PT:Africa/Addis_Ababa:180:en-GB:159:40:8:20261226:20261226:df0w|13.-:-:NO:100:0:1
+1.1:L2:N1:-:fyfi:2:MY8GP8EF:0:25:PC:-:-:-:3|3.exam-Math · :-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:16:20261226
+1.1:L2:A0:-:fyfi:3:MY8GPAB6:3:2475:PC:-:-:-:3|13.76:0:NO:100:0:1:10240

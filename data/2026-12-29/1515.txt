@@ -1,0 +1,13 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 15:15 EAT  sealed=16:15
+
+@0966569235  name="Abdurezak Mohammed"  nickname="Lucky Leopard 12"  campus="Abaya"  tg=6530776665  device=dnwgh4qkamy7chmtj  batch=1798549009  lines=10  uid=u55417
+1.1:L2:A2:-:52n5:22:MY8O77A4:0:2486:SN:SC:-:-:4:RS|13.69:0:NO:93:0:1:10240
+1.1:L2:A0:-:52n5:23:MY8O79AT:3:2617:SN:SC:-:-:4|13.69:0:NO:93:0:1:10240
+1.1:L1:A1:-:owsh:1:MY8PMIGQ:0:112:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:0:0:0:11|12.-:SM-A105F:WV:AN:11:2.0.0:-:412:869:18:PT:Africa/Addis_Ababa:180:en-GB:159:20:8:20261228:20261228:rmmi|13.-:-:NO:90:0:1
+1.1:L2:N1:-:owsh:2:MY8PMIHQ:0:36:SN:-:-:-:4|3.MA4:6|4.-:-:-:-:-:-:-:-:-:-:-:-:-:2:20261228|6.-:-:-:MA:4
+1.1:L2:S1:-:owsh:3:MY8PMJO4:2:1526:SN:-:-:-:4|3.MA4:6:85:c2.1:-:-:6:6:-:-:1525:1:c2.1:c2.1:0:-:-:-:-:-:PG:-:-:MY8PMJO2:1525|4.-:-:1:1
+1.1:L2:N1:-:owsh:4:MY8PMT8N:14:12403:SC:SN:-:-:3
+1.1:L2:N1:-:owsh:5:MY8PMXE1:19:5378:LB:SC:-:-:2
+1.1:L2:N1:-:owsh:6:MY8PMZLC:22:2855:HM:LB:-:-:1
+1.1:L2:N1:-:owsh:7:MY8PN3VS:28:5560:EX:HM:-:-:2
+1.1:L4:K1:-:owsh:8:MY8PN5J9:30:2141:EX:HM:-:-:2|13.64:0:NO:90:0:1:10240
