@@ -1,0 +1,19 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 20:15 EAT  sealed=23:30
+
+@0904558388  name="Tekilu Dayo"  nickname="Keen Hippo 13"  campus="Main"  tg=7551505212  device=dji9ox5v8my74gsya  batch=1798565306  lines=8  uid=u61aef
+1.1:L2:A2:-:ff7f:21:MY8ZAFO6:0:1909627:TS:EX:-:-:3:RS|13.60:0:WF:90:0:0:10240
+1.1:L2:O0:-:ff7f:22:MY8ZAFRT:0:131:TS:EX:-:-:3|13.60:0:WF:90:0:0:10240
+1.1:L4:K1:-:ff7f:23:MY8ZAFS4:0:11:TS:EX:-:-:3|13.60:0:WF:90:0:0:10240
+1.1:L2:O1:-:ff7f:24:MY8ZAFTC:0:44:TS:EX:-:-:3|13.58:0:NO:90:0:1:10240
+1.1:L2:O0:-:ff7f:25:MY8ZAFTD:0:1:TS:EX:-:-:3|13.58:0:NO:90:0:1:10240
+1.1:L2:O1:-:ff7f:26:MY8ZAFTF:0:2:TS:EX:-:-:3|13.58:0:NO:90:0:1:10240
+1.1:L4:K1:-:ff7f:27:MY8ZAJR0:5:5097:TS:EX:-:-:3|13.58:0:NO:90:0:1:10240
+1.1:L2:A0:-:ff7f:28:MY8ZCG8K:94:88760:TS:EX:-:-:3|13.58:0:NO:90:0:1:10240
+
+@0904558388  name="Tekilu Dayo"  nickname="Keen Hippo 13"  campus="Main"  tg=7551505212  device=dji9ox5v8my74gsya  batch=1798566050  lines=6  uid=u61aef
+1.1:L2:A2:-:ff7f:29:MY8ZE26Y:0:75110:TS:EX:-:-:3:RS|13.58:0:NO:90:0:1:10240
+1.1:L2:A0:-:ff7f:30:MY8ZE7HZ:7:6877:TS:EX:-:-:3|13.58:0:NO:90:0:1:10240
+1.1:L2:A2:-:ff7f:31:MY8ZRG9Z:0:617904:TS:EX:-:-:3:RS|13.58:0:NO:90:0:1:10240
+1.1:L2:Q1:-:ff7f:32:MY8ZRIMB:3:3036:TS:EX:-:-:3|5.-:x5:6:21:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:NT:-:-:MA
+1.1:L2:Q4:-:ff7f:33:MY8ZRIMC:3:1:TS:EX:-:-:3|5.-:x5:6:21:-:-:1:-:1:-:-:-:-:-:-:-:-:-:-:NT:-:-:MA
+1.1:L2:A0:-:ff7f:34:MY8ZSE9X:44:41025:TS:EX:-:-:3|13.58:0:NO:90:0:1:10240
