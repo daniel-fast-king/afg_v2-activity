@@ -1,0 +1,9 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-30 19:45 EAT  sealed=22:15
+
+@0923771347  name="Ngusu Solomon"  nickname="Bright Falcon 53"  campus="Abaya"  tg=7677848421  device=d5224xcg8my6uj0h5  batch=1798650086  lines=6  uid=u04d63
+1.1:L2:A2:-:uufh:23:MYADOLDX:0:1606683:TS:EX:-:-:2:RS|13.82:0:NO:100:0:1:10240
+1.1:L2:A0:-:uufh:24:MYADOMG1:1:1372:TS:EX:-:-:2|13.81:0:NO:100:0:1:10240
+1.1:L2:A2:-:uufh:25:MYADT9MC:0:216659:TS:EX:-:-:2:RS|13.81:0:NO:100:0:1:10240
+1.1:L2:O0:-:uufh:26:MYADT9NI:0:42:TS:EX:-:-:2|13.81:0:NO:100:0:1:10240
+1.1:L2:O1:-:uufh:27:MYADT9NK:0:2:TS:EX:-:-:2|13.81:0:NO:100:0:1:10240
+1.1:L2:A0:-:uufh:28:MYADTL89:15:15001:TS:EX:-:-:2|13.80:0:NO:100:0:1:10240
