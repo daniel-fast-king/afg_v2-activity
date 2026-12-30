@@ -1,0 +1,17 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-30 23:00 EAT  sealed=23:45
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798661386  lines=5  uid=u3757f
+1.1:L2:A2:-:bp1i:34:MYAKI6CB:0:24553:PC:EX:-:-:2:RS|13.83:0:WF:100:0:0:10240
+1.1:L2:A0:-:bp1i:35:MYAKIL3G:19:19121:PC:EX:-:-:2|13.82:0:WF:100:0:0:10240
+1.1:L2:A2:-:bp1i:36:MYAKILPQ:0:802:PC:EX:-:-:2:RS|13.82:0:WF:100:0:0:10240
+1.1:L4:K1:-:bp1i:37:MYAKIORQ:4:3960:PC:EX:-:-:2|13.82:0:WF:100:0:0:10240
+1.1:L2:A0:-:bp1i:38:MYAKJS67:55:51065:PC:EX:-:-:2|13.82:0:WF:100:0:0:10240
+
+@0927478649  name="yesuf ousman"  nickname="Lucky Eagle 26"  campus="Abaya"  tg=6969212449  device=ddaecwdbdmy97z5c6  batch=1798662830  lines=7  uid=u6a01d
+1.1:L2:O1:-:fxip:13:MYAKJYIZ:952:99511:PC:EX:-:-:3|13.21:1:NO:97:0:1:15460
+1.1:L2:O0:-:fxip:14:MYAKK2LA:957:5267:PC:EX:-:-:3|13.21:1:4G:97:0:0:15460
+1.1:L2:O1:-:fxip:15:MYAKMZ24:1092:135390:PC:EX:-:-:3|13.21:1:NO:97:0:1:15460
+1.1:L2:O0:-:fxip:16:MYAKN4PF:1100:7319:PC:EX:-:-:3|13.21:1:4G:97:0:0:15460
+1.1:L1:A1:-:idai:1:MYALE3FK:0:261:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:20:4:0:0|12.-:Infinix X657:WV:AN:10:2.0.0:-:360:800:20:PT:Africa/Addis_Ababa:180:en-US:142:20:4:20261230:20261230:mspd|13.-:-:4G:94:0:0
+1.1:L2:N1:-:idai:2:MYALE3H4:0:56:PC:-:-:-:3|3.exam-Math · :-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:5:20261230
+1.1:L4:K1:-:idai:3:MYALEQEB:30:29707:PC:-:-:-:3|13.21:1:4G:94:0:0:15460
