@@ -1,0 +1,8 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-28 15:00 EAT  sealed=22:00  late=1
+
+@0949072596  name="kidist Robel"  nickname="Bright Zebra 58"  campus="Abaya"  tg=6904171814  device=dd2zaj80nmy4kjvnt  batch=1798460107  lines=5  uid=u36db3
+1.1:L1:A1:-:kdqh:1:MY78OKJJ:0:323:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:15:10:2:26|12.-:itel A661W:WV:AN:11:2.0.0:-:360:806:20:PT:Africa/Addis_Ababa:180:en-US:159:10:4:20261226:20261226:bzge|13.-:-:NO:100:0:1
+1.1:L2:N1:-:kdqh:2:MY78OKLW:0:85:SN:-:-:-:4|3.LO3:11|4.-:-:-:-:-:-:-:-:-:-:-:-:-:2:20261226|6.-:-:-:LO:3
+1.1:L2:S1:-:kdqh:3:MY78OMCY:3:2270:SN:-:-:-:4|3.LO3:11:54:c2.5:-:-:20:20:-:-:2271:2:c2.5:c2.6:0:-:-:-:-:-:PG:-:-:MY78OMCX:2271|4.-:-:1:2
+1.1:L4:K1:-:kdqh:4:MY78P7GW:30:27358:SN:-:-:-:4|13.73:0:NO:100:0:1:10240
+1.1:L2:A0:-:kdqh:5:MY78PNWN:51:21303:SN:-:-:-:4|13.73:0:NO:100:0:1:10240

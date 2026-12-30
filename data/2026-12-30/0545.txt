@@ -1,0 +1,36 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-30 05:45 EAT  sealed=22:00
+
+@0949072596  name="kidist Robel"  nickname="Bright Zebra 58"  campus="Abaya"  tg=6904171814  device=dd2zaj80nmy4kjvnt  batch=1798599463  lines=3  uid=u36db3
+1.1:L1:A1:-:1c6f:1:MY9JNY02:0:302:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:24:18:3:53|12.-:itel A661W:WV:AN:11:2.0.0:-:360:806:20:PT:Africa/Addis_Ababa:180:en-US:159:10:4:20261226:20261226:bzge|13.-:-:NO:100:0:1
+1.1:L2:N1:-:1c6f:2:MY9JNY1D:0:47:LS:-:-:-:3
+1.1:L2:A0:-:1c6f:3:MY9JOK57:29:28650:LS:-:-:-:3|13.83:0:NO:100:0:1:10240
+
+@0949072596  name="kidist Robel"  nickname="Bright Zebra 58"  campus="Abaya"  tg=6904171814  device=dd2zaj80nmy4kjvnt  batch=1798599504  lines=11  uid=u36db3
+1.1:L2:A2:-:1c6f:4:MY9JOLRC:0:2093:LS:-:-:-:3:RS|13.83:0:NO:100:0:1:10240
+1.1:L2:N1:-:1c6f:5:MY9JONCQ:2:2066:LB:LS:-:-:2
+1.1:L2:N1:-:1c6f:6:MY9JOVUU:13:11020:PL:LB:-:-:3
+1.1:L2:Y1:-:1c6f:7:MY9JOVUU:13:0:PL:LB:-:-:3|11.-:7
+1.1:L2:N1:-:1c6f:8:MY9JOZDP:18:4567:LB:PL:-:-:2
+1.1:L2:M1:-:1c6f:9:MY9JP25X:21:3608:LB:PL:-:-:2|8.sample-audio:AU:0:0:1:0:0:10
+1.1:L2:M2:-:1c6f:10:MY9JP3ZQ:24:2369:LB:PL:-:-:2|8.sample-audio:AU:0:6:-:1:0:10:4
+1.1:L4:K1:-:1c6f:11:MY9JP84A:29:5348:LB:PL:-:-:2|13.83:0:NO:100:0:1:10240
+1.1:L2:S1:-:1c6f:12:MY9JPAN9:32:3275:LB:PL:-:-:2|3.-:-:-:-:-:65:99:99:DN:86:14583:27:streak:60:-:-:1:-:-:-:-:517:582
+1.1:L2:S3:-:1c6f:13:MY9JPANC:32:3:LB:PL:-:-:2|3.-:-:-:-:-:-:99:-:-:-:-:-:-:-:-:-:1
+1.1:L2:A0:-:1c6f:14:MY9JPFGQ:39:6242:LB:PL:-:-:2|13.83:0:NO:100:0:1:10240
+
+@0949072596  name="kidist Robel"  nickname="Bright Zebra 58"  campus="Abaya"  tg=6904171814  device=dd2zaj80nmy4kjvnt  batch=1798599618  lines=15  uid=u36db3
+1.1:L2:A2:-:1c6f:15:MY9JPHU7:0:3077:LB:PL:-:-:2:RS|13.83:0:NO:100:0:1:10240
+1.1:L2:M1:-:1c6f:16:MY9JPVGA:18:17643:LB:PL:-:-:2|8.sample-video:AU:0:0:1:1:0:10
+1.1:L2:M2:-:1c6f:17:MY9JPYI3:22:3953:LB:PL:-:-:2|8.sample-video:AU:4:4:-:1:0:10:100
+1.1:L2:M5:-:1c6f:18:MY9JPYIB:22:8:LB:PL:-:-:2|8.sample-video:AU:4:4:-:1:0:10:100:1
+1.1:L2:N1:-:1c6f:19:MY9JQ5B6:30:8815:HM:LB:-:-:1
+1.1:L2:S1:-:1c6f:20:MY9JQ8UV:35:4597:HM:LB:-:-:1|3.-:-:-:-:-:360:53:53:UP:324:4594:-:-:-:-:-:-:HE:F:-:-:726:1403
+1.1:L2:N1:-:1c6f:21:MY9JQB0A:38:2787:EX:HM:-:-:2
+1.1:L2:S1:-:1c6f:22:MY9JQL4O:51:13118:EX:HM:-:-:2|3.-:-:-:-:-:153:100:100:DN:503:13115:15:streak:me:-:-:1:-:-:-:-:726:879
+1.1:L2:S3:-:1c6f:23:MY9JQL4P:51:1:EX:HM:-:-:2|3.-:-:-:-:-:-:100:-:-:-:-:-:-:-:-:-:1
+1.1:L2:N1:-:1c6f:24:MY9JQS2A:60:8985:TS:EX:-:-:3
+1.1:L2:N1:-:1c6f:25:MY9JQXOY:67:7296:EX:TS:-:-:2
+1.1:L2:N1:-:1c6f:26:MY9JRB3T:85:17383:TS:EX:-:-:3
+1.1:L2:N1:-:1c6f:27:MY9JRF0L:90:5068:EX:TS:-:-:2
+1.1:L2:S1:-:1c6f:28:MY9JRMAY:99:9445:EX:TS:-:-:2|3.-:-:-:-:-:0:0:0:UP:588:9442:17:streak:me:-:-:-:-:-:-:-:726:879
+1.1:L2:A0:-:1c6f:29:MY9JRVJD:111:11967:EX:TS:-:-:2|13.83:0:NO:100:0:1:10240

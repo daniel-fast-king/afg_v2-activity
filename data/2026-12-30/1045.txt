@@ -1,0 +1,12 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-30 10:45 EAT  sealed=22:00
+
+@0949072596  name="kidist Robel"  nickname="Bright Zebra 58"  campus="Abaya"  tg=6904171814  device=dd2zaj80nmy4kjvnt  batch=1798617034  lines=4  uid=u36db3
+1.1:L1:A1:-:sjtc:1:MY9U534R:0:409:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:25:18:3:53|12.-:itel A661W:WV:AN:11:2.0.0:-:360:806:20:PT:Africa/Addis_Ababa:180:en-US:159:10:4:20261226:20261226:bzge|13.-:-:NO:100:0:1
+1.1:L2:N1:-:sjtc:2:MY9U5385:1:122:PC:-:-:-:3|3.exam-Geograp:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:6:20261226
+1.1:L2:N1:-:sjtc:3:MY9U556G:3:2531:EX:PC:-:-:2
+1.1:L2:A0:-:sjtc:4:MY9U55KY:4:522:EX:PC:-:-:2|13.99:0:NO:100:0:1:10240
+
+@0949072596  name="kidist Robel"  nickname="Bright Zebra 58"  campus="Abaya"  tg=6904171814  device=dd2zaj80nmy4kjvnt  batch=1798617162  lines=3  uid=u36db3
+1.1:L2:A2:-:sjtc:5:MY9U5BTZ:0:8101:EX:PC:-:-:2:RS|13.99:0:NO:100:0:1:10240
+1.1:L4:K1:-:sjtc:6:MY9U5PZU:18:18355:EX:PC:-:-:2|13.99:0:NO:100:0:1:10240
+1.1:L2:A0:-:sjtc:7:MY9U7WMU:120:101916:EX:PC:-:-:2|13.99:0:NO:100:0:1:10240
