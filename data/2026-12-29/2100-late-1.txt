@@ -1,0 +1,5 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 21:00 EAT  sealed=10:30  late=1
+
+@0989350338  name="Kasahun ketema"  nickname="Swift Eagle 29"  campus="Main"  tg=8619283872  device=d5p0b7117my571nby  batch=1798567984  lines=2  uid=uc7508
+1.1:L2:A2:-:rnx1:31:MY90VSVM:0:812844:PX:LS:-:-:4:RS|13.55:0:NO:99:0:1:10240
+1.1:L2:A0:-:rnx1:32:MY90XUL4:96:95526:PX:LS:-:-:4|13.54:0:NO:99:0:1:10240
