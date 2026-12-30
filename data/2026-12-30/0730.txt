@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-30 07:30 EAT  sealed=08:15
+
+@0906913486  name="Ermiyas tekle"  nickname="Bold Heron 64"  campus="Abaya"  tg=8171357099  device=d58np93msmy9n3tqc  batch=1798605283  lines=3  uid=ufa76c
+1.1:L4:K1:-:z6kc:1:MY9N4DB9:95:270041:LG:LG:-:-:1|13.52:0:4G:100:0:0:10240
+1.1:L2:N1:-:z6kc:2:MY9N57P3:134:39378:MT:LG:-:-:1
+1.1:L2:A0:-:z6kc:3:MY9N5AJ9:138:3678:LG:LG:-:-:1|13.51:0:4G:100:0:0:10240
