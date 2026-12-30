@@ -1,0 +1,9 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-30 22:15 EAT  sealed=23:00
+
+@0927478649  name="yesuf ousman"  nickname="Lucky Eagle 26"  campus="Abaya"  tg=6969212449  device=ddaecwdbdmy97z5c6  batch=1798658833  lines=6  uid=u6a01d
+1.1:L1:A1:-:e0bb:1:MYAIZ6VK:0:272:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:16:4:0:0|12.-:Infinix X657:WV:AN:10:2.0.0:-:360:800:20:PT:Africa/Addis_Ababa:180:en-US:142:20:4:20261230:20261230:mspd|13.-:-:NO:100:0:1
+1.1:L2:N1:-:e0bb:2:MYAIZ71I:0:214:EX:-:-:-:2
+1.1:L2:N1:-:e0bb:3:MYAIZM4P:20:19555:PC:EX:-:-:3|3.exam-Math · :-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:3:20261230
+1.1:L4:K1:-:e0bb:4:MYAIZTTV:30:9978:PC:EX:-:-:3|13.22:0:NO:100:0:1:15460
+1.1:L2:N1:-:e0bb:5:MYAJ10VU:86:55799:EX:PC:-:-:2
+1.1:L2:A0:-:e0bb:6:MYAJ12HX:88:2091:EX:PC:-:-:2|13.22:0:NO:100:0:1:15460
