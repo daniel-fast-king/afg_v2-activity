@@ -1,0 +1,16 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-30 07:15 EAT  sealed=22:30
+
+@0703860948  name="Seya man"  nickname="Keen Falcon 39"  campus="Abaya"  tg=7693097173  device=dc3h94uwgmy915yls  batch=1798604737  lines=5  uid=u68c31
+1.1:L2:A2:-:n350:4:MY9MT7W8:0:578:LG:-:-:-:1:RS|13.73:0:NO:93:0:1:10240
+1.1:L2:A0:-:n350:5:MY9MT8WA:1:1298:LG:-:-:-:1|13.73:0:NO:93:0:1:10240
+1.1:L2:A2:-:n350:6:MY9MTAWY:0:2616:LG:-:-:-:1:RS|13.73:0:NO:93:0:1:10240
+1.1:L2:N1:-:n350:7:MY9MTGB4:7:6990:MT:LG:-:-:1
+1.1:L2:A0:-:n350:8:MY9MTL5C:13:6272:LG:LG:-:-:1|13.73:0:NO:93:0:1:10240
+
+@0703860948  name="Seya man"  nickname="Keen Falcon 39"  campus="Abaya"  tg=7693097173  device=dc3h94uwgmy915yls  batch=1798629354  lines=6  uid=u68c31
+1.1:L2:A2:-:n350:9:MY9MTPUM:0:6094:LG:LG:-:-:1:RS|13.73:0:NO:93:0:1:10240
+1.1:L2:A0:-:n350:10:MY9MTQJ4:1:882:LG:LG:-:-:1|13.73:0:NO:93:0:1:10240
+1.1:L1:A1:-:xve2:1:MYA1H31B:0:70:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:0:0:0:0|12.-:SM-M146B:WV:AN:15:2.0.0:-:384:857:28:PT:Africa/Addis_Ababa:180:en-US:159:40:8:20261229:20261229:31tl|13.-:-:4G:100:0:0
+1.1:L2:N1:-:xve2:2:MYA1H31V:0:20:LG:-:-:-:1
+1.1:L2:N1:-:xve2:3:MYA1H4PW:2:2161:MT:LG:-:-:1
+1.1:L2:A0:-:xve2:4:MYA1H826:7:4330:LG:LG:-:-:1|13.53:0:4G:100:0:0:10240
