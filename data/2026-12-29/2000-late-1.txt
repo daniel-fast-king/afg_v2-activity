@@ -1,0 +1,29 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 20:00 EAT  sealed=13:30  late=1
+
+@0955010505  name="MILIEN GEBREHAWERYA"  nickname="Keen Ibex 39"  campus="Main"  tg=6825819925  device=dnaopgk2nmy3vywiu  batch=1798563730  lines=7  uid=u72e3b
+1.1:L2:N1:-:fci6:14:MY8YD5VI:31:677:EX:PC:-:-:2
+1.1:L2:N1:-:fci6:15:MY8YD8EC:34:3270:PC:EX:-:-:3|3.exam-Logic ·:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:7:20261226
+1.1:L2:N1:-:fci6:16:MY8YD947:35:931:EX:PC:-:-:2
+1.1:L2:N1:-:fci6:17:MY8YDBPM:38:3363:PC:EX:-:-:3|3.exam-Logic ·:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:8:20261226
+1.1:L2:N1:-:fci6:18:MY8YDDAL:40:2051:EX:PC:-:-:2
+1.1:L2:N1:-:fci6:19:MY8YDE20:41:987:PC:EX:-:-:3|3.exam-Logic ·:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:9:20261226
+1.1:L2:A0:-:fci6:20:MY8YEOLU:102:60330:PC:EX:-:-:3|13.92:0:NO:91:0:1:10240
+
+@0955010505  name="MILIEN GEBREHAWERYA"  nickname="Keen Ibex 39"  campus="Main"  tg=6825819925  device=dnaopgk2nmy3vywiu  batch=1798563848  lines=6  uid=u72e3b
+1.1:L2:A2:-:fci6:21:MY8YG1JA:0:63412:PC:EX:-:-:3:RS|13.92:0:NO:91:0:1:10240
+1.1:L4:K1:-:fci6:22:MY8YG8WR:10:9557:PC:EX:-:-:3|13.91:0:NO:91:0:1:10240
+1.1:L2:N1:-:fci6:23:MY8YGV8V:39:28948:EX:PC:-:-:2
+1.1:L2:N1:-:fci6:24:MY8YGZE6:44:5375:PC:EX:-:-:3|3.exam-Logic ·:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:10:20261226
+1.1:L2:N1:-:fci6:25:MY8YH5KU:52:8016:EX:PC:-:-:2
+1.1:L2:A0:-:fci6:26:MY8YH78B:54:2141:EX:PC:-:-:2|13.91:0:NO:91:0:1:10240
+
+@0955010505  name="MILIEN GEBREHAWERYA"  nickname="Keen Ibex 39"  campus="Main"  tg=6825819925  device=dnaopgk2nmy3vywiu  batch=1798563910  lines=5  uid=u72e3b
+1.1:L2:A2:-:fci6:27:MY8YHV97:0:31136:EX:PC:-:-:2:RS|13.91:0:NO:91:0:1:10240
+1.1:L2:N1:-:fci6:28:MY8YHXGC:3:2849:PC:EX:-:-:3|3.exam-Logic ·:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:11:20261226
+1.1:L2:N1:-:fci6:29:MY8YHZ6P:5:2245:EX:PC:-:-:2
+1.1:L2:N1:-:fci6:30:MY8YI13I:8:2477:PC:EX:-:-:3|3.exam-Logic ·:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:12:20261226
+1.1:L2:A0:-:fci6:31:MY8YIIXB:31:23105:PC:EX:-:-:3|13.91:0:NO:91:0:1:10240
+
+@0955010505  name="MILIEN GEBREHAWERYA"  nickname="Keen Ibex 39"  campus="Main"  tg=6825819925  device=dnaopgk2nmy3vywiu  batch=1798564668  lines=2  uid=u72e3b
+1.1:L2:A2:-:fci6:32:MY8YIZKC:0:21565:PC:EX:-:-:3:RS|13.91:0:NO:91:0:1:10240
+1.1:L2:A0:-:fci6:33:MY8YYS88:737:736988:PC:EX:-:-:3|13.90:0:NO:91:0:1:10240
