@@ -1,0 +1,5 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 15:45 EAT  sealed=14:00  late=1
+
+@0931563339  name="Chala mosisa"  nickname="Brave Lion 57"  campus="Abaya"  tg=8086022767  device=d2mqs89bhmy5kuk5g  batch=1798548775  lines=2  uid=ud7048
+1.1:L2:A2:-:jo7w:7:MY8PC2WG:0:111727:PC:EX:-:-:3:RS|13.65:0:NO:100:0:1:10240
+1.1:L2:A0:-:jo7w:8:MY8PI4KQ:282:282106:PC:EX:-:-:3|13.65:0:NO:100:0:1:10240

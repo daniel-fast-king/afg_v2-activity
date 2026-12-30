@@ -1,0 +1,9 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 15:30 EAT  sealed=14:00
+
+@0931563339  name="Chala mosisa"  nickname="Brave Lion 57"  campus="Abaya"  tg=8086022767  device=d2mqs89bhmy5kuk5g  batch=1798548381  lines=6  uid=ud7048
+1.1:L1:A1:-:jo7w:1:MY8P0TQ1:0:199:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:4:2:3:3|12.-:Infinix X6825:WV:AN:12:2.0.0:-:501:1141:14:PT:Africa/Addis_Ababa:180:en-US:159:40:8:20261227:20261227:1vl7|13.-:-:NO:100:0:1
+1.1:L2:N1:-:jo7w:2:MY8P0TR2:0:37:HM:-:-:-:1
+1.1:L2:N1:-:jo7w:3:MY8P0WYZ:4:4173:EX:HM:-:-:2
+1.1:L2:N1:-:jo7w:4:MY8P10SG:9:4949:PC:EX:-:-:3|3.exam-Geograp:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:1:20261227
+1.1:L4:K1:-:jo7w:5:MY8P1GQP:30:20673:PC:EX:-:-:3|13.65:0:NO:100:0:1:10240
+1.1:L2:A0:-:jo7w:6:MY8P9OOX:414:383552:PC:EX:-:-:3|13.65:0:NO:100:0:1:10240
