@@ -1,0 +1,7 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-31 09:00 EAT  sealed=10:30  late=1
+
+@0986833285  name="Singita Degefa"  nickname="Bright Falcon 46"  campus="Main"  tg=8444738036  device=db2j20vlemy4rjf9c  batch=1798696940  lines=4  uid=u8ffe7
+1.1:L2:A2:-:jzsd:32:MYB5PRMO:0:240513:SN:SC:-:-:4:RS|13.96:0:NO:100:0:1:10240
+1.1:L2:P1:-:jzsd:33:MYB5PS17:1:523:SN:SC:-:-:4|3.LO3:12:41:c3.1:-:-:24:24:-:-:267314:16:map.1:c3.4:1:-:-:-:-:-:PG:-:-:MYB5PS16:267314|4.-:-:7:17
+1.1:L2:S1:-:jzsd:34:MYB5PT1L:2:1310:SN:SC:-:-:4|3.LO3:11:42:c3.1:-:-:24:24:-:-:1311:16:map.1:c3.4:1:1:-:-:-:-:PG:-:-:MYB5K1RS:3032|4.-:-:7:17
+1.1:L2:A0:-:jzsd:35:MYB5PTOG:3:823:SN:SC:-:-:4|13.96:0:NO:100:0:1:10240
