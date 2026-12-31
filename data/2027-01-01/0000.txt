@@ -1,0 +1,16 @@
+#afg v1  codebook=1  app=2.0.0  window=2027-01-01 00:00 EAT  sealed=00:45
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798751051  lines=3  uid=u3757f
+1.1:L1:A1:-:ahlp:1:MYC1XEDD:0:184:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:5:2:0:2|12.-:SM-M135FU:WV:AN:14:2.0.0:-:384:857:28:PT:Africa/Addis_Ababa:180:en-IN:159:40:8:20261228:20261228:crp4|13.-:-:NO:100:0:1
+1.1:L2:N1:-:ahlp:2:MYC1XEE4:0:27:SP:-:-:-:2|9.-:-:0:-:-:-:-:1
+1.1:L2:A0:-:ahlp:3:MYC1XM1B:10:9907:SP:-:-:-:2|13.50:0:NO:100:0:1:10240
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798751085  lines=8  uid=u3757f
+1.1:L2:A2:-:ahlp:4:MYC1XMYH:0:1194:SP:-:-:-:2:RS|13.50:0:NO:100:0:1:10240
+1.1:L2:N1:-:ahlp:5:MYC1XP8K:3:2955:EX:SP:-:-:1
+1.1:L2:S1:-:ahlp:6:MYC1XT16:8:4918:EX:SP:-:-:1|3.-:-:-:-:-:59:99:99:DN:635:4916:15:streak:me:-:-:1:-:-:-:-:818:877
+1.1:L2:S3:-:ahlp:7:MYC1XT16:8:0:EX:SP:-:-:1|3.-:-:-:-:-:-:99:-:-:-:-:-:-:-:-:-:1
+1.1:L2:N1:-:ahlp:8:MYC1XUP2:10:2156:PC:EX:-:-:2|3.exam-Logic ·:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:4:20261228
+1.1:L4:K1:-:ahlp:9:MYC1Y1E0:19:8674:PC:EX:-:-:2|13.50:0:NO:100:0:1:10240
+1.1:L2:N1:-:ahlp:10:MYC1Y9QN:30:10823:EX:PC:-:-:1
+1.1:L2:A0:-:ahlp:11:MYC1YCK2:33:3651:EX:PC:-:-:1|13.50:0:NO:100:0:1:10240
