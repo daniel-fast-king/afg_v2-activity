@@ -1,0 +1,13 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-30 22:15 EAT  sealed=18:15  late=3
+
+@0960579804  name="Samuel dachew"  nickname="Clever Falcon 60"  campus="Main"  tg=6430937524  device=dim7rmcvcmy829dls  batch=1798729818  lines=10  uid=u3f9aa
+1.1:L1:A1:-:g8hs:1:MYAINUF1:0:206:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:1:8:1:0|12.-:SM-E156B:WV:AN:16:2.0.0:-:384:832:28:PT:Africa/Addis_Ababa:180:en-IN:159:40:8:20261229:20261229:m2tr|13.-:-:4G:100:0:0
+1.1:L2:N1:-:g8hs:2:MYAINUH2:0:73:SP:-:-:-:2|9.-:-:34:-:-:-:-:1
+1.1:L1:A1:-:srhz:1:MYBP9VRG:0:76:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:1:8:1:0|12.-:SM-E156B:WV:AN:16:2.0.0:-:384:832:28:PT:Africa/Addis_Ababa:180:en-IN:159:40:8:20261229:20261229:m2tr|13.-:-:4G:92:0:0
+1.1:L2:N1:-:srhz:2:MYBP9VRQ:0:10:HM:-:-:-:1
+1.1:L2:N1:-:srhz:3:MYBPA1UI:8:7876:EX:HM:-:-:2
+1.1:L2:S1:-:srhz:4:MYBPA310:9:1530:EX:HM:-:-:2|3.-:-:-:-:-:95:100:100:DN:597:1527:16:streak:me:-:-:1:-:-:-:-:789:884
+1.1:L2:S3:-:srhz:5:MYBPA311:9:1:EX:HM:-:-:2|3.-:-:-:-:-:-:100:-:-:-:-:-:-:-:-:-:1
+1.1:L2:N1:-:srhz:6:MYBPA6BG:14:4263:TS:EX:-:-:3
+1.1:L2:N1:-:srhz:7:MYBPABTZ:21:7147:EX:TS:-:-:2
+1.1:L4:K1:-:srhz:8:MYBPAIW7:30:9152:EX:TS:-:-:2|13.9:0:4G:92:0:0:10240
