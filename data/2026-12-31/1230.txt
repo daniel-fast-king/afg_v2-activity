@@ -1,0 +1,5 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-31 12:30 EAT  sealed=15:15
+
+@0903648825  name="Abdurezak Nuru"  nickname="Calm Heron 80"  campus="Abaya"  tg=5742871936  device=d79jnkg6ymya0vy02  batch=1798719251  lines=2  uid=uf1dbf
+1.1:L2:O1:-:aoau:7:MYBDAISL:20:6745:HM:-:-:-:1|13.77:0:NO:100:0:1:10240
+1.1:L2:A2:-:aoau:8:MYBJ00MB:0:9587582:HM:-:-:-:1:RS|13.77:0:4G:100:0:0:10240
