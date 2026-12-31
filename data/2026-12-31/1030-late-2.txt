@@ -1,0 +1,7 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-31 10:30 EAT  sealed=00:15  late=2
+
+@0904715030  name="Siltanu alehegn"  nickname="Noble Cheetah 29"  campus="Main"  tg=8847248381  device=d2nwk5n95my6y7y8n  batch=1798703037  lines=4  uid=u3757f
+1.1:L1:A1:-:k7jf:1:MYB9AC5Q:0:142:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:4:0:0:0|12.-:SM-M135FU:WV:AN:14:2.0.0:-:384:857:28:PT:Africa/Addis_Ababa:180:en-IN:159:40:8:20261228:20261228:crp4|13.-:-:NO:97:0:1
+1.1:L2:N1:-:k7jf:2:MYB9AC6C:0:22:PC:-:-:-:2|3.exam-Logic ·:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:3:20261228
+1.1:L4:K1:-:k7jf:3:MYB9AZ7J:30:29851:PC:-:-:-:2|13.44:0:NO:97:0:1:10240
+1.1:L2:A0:-:k7jf:4:MYB9CI11:101:71046:PC:-:-:-:2|13.44:0:NO:97:0:1:10240
