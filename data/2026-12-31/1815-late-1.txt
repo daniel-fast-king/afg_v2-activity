@@ -1,0 +1,15 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-31 18:15 EAT  sealed=22:30  late=1
+
+@0998570066  name="Natnael Mathewos"  nickname="Calm Leopard 83"  campus="Abaya"  tg=6910959044  device=dc6phdx4pmy5u9oes  batch=1798730279  lines=3  uid=u740ea
+1.1:L2:A0:-:ezm1:177:MYBPK7YS:2595:1672480:PC:EX:-:-:3|13.86:0:NO:100:0:1:10240
+1.1:L2:A2:-:ezm1:178:MYBPKCZO:0:6512:PC:EX:-:-:3:RS|13.86:0:NO:100:0:1:10240
+1.1:L2:A0:-:ezm1:179:MYBPKEET:2:1841:PC:EX:-:-:3|13.86:0:NO:100:0:1:10240
+
+@0998570066  name="Natnael Mathewos"  nickname="Calm Leopard 83"  campus="Abaya"  tg=6910959044  device=dc6phdx4pmy5u9oes  batch=1798731784  lines=7  uid=u740ea
+1.1:L2:A2:-:ezm1:180:MYBPKHV5:0:4476:PC:EX:-:-:3:RS|13.86:0:NO:100:0:1:10240
+1.1:L2:A0:-:ezm1:181:MYBPKPQV:10:10214:PC:EX:-:-:3|13.86:0:NO:100:0:1:10240
+1.1:L1:A1:-:bx6x:1:MYBQG0IZ:0:180:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:30:11:2:4|12.-:TECNO KM5:WV:AN:15:2.0.0:-:360:800:20:PT:Africa/Addis_Ababa:180:en-US:159:40:8:20261227:20261227:g13c|13.-:-:NO:100:0:1
+1.1:L2:N1:-:bx6x:2:MYBQG0JS:0:29:PC:-:-:-:3|3.exam-Geograp:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:11:20261227
+1.1:L2:N1:-:bx6x:3:MYBQG33W:4:3316:EX:PC:-:-:2
+1.1:L2:N1:-:bx6x:4:MYBQG8BI:10:6754:PC:EX:-:-:3|3.exam-Geograp:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:12:20261227
+1.1:L4:K1:-:bx6x:5:MYBQGNK5:30:19751:PC:EX:-:-:3|13.85:0:NO:100:0:1:10240

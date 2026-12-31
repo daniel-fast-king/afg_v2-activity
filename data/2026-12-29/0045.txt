@@ -1,0 +1,6 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-29 00:45 EAT  sealed=22:30
+
+@0998570066  name="Natnael Mathewos"  nickname="Calm Leopard 83"  campus="Abaya"  tg=6910959044  device=dc6phdx4pmy5u9oes  batch=1798494854  lines=3  uid=u740ea
+1.1:L2:A2:-:k9kw:294:MY7TBUU8:0:268960:EX:TS:-:-:2:RS|13.25:0:NO:100:0:1:10240
+1.1:L2:N1:-:k9kw:295:MY7TBXQ9:4:3745:PC:EX:-:-:3|3.exam-Physics:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:PI|4.-:-:-:-:-:-:-:-:-:-:-:-:-:2:20261227
+1.1:L2:A0:-:k9kw:296:MY7TEEWM:119:115573:PC:EX:-:-:3|13.25:0:NO:100:0:1:10240
