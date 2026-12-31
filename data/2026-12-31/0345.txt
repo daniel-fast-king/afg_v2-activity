@@ -1,0 +1,10 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-31 03:45 EAT  sealed=16:00
+
+@0955010505  name="MILIEN GEBREHAWERYA"  nickname="Keen Ibex 39"  campus="Main"  tg=6825819925  device=dnaopgk2nmy3vywiu  batch=1798677989  lines=7  uid=u72e3b
+1.1:L2:A2:-:q8br:79:MYAUEJNC:0:322783:SN:SC:-:-:4:RS|13.37:0:NO:96:0:1:10240
+1.1:L2:P1:-:q8br:80:MYAUEV8X:15:15033:SN:SC:-:-:4|3.MA3:12:63:-:-:-:17:100:-:-:909662:14:test.6:-:0:-:-:-:-:-:PG:-:-:MYAUEV8S:909662|4.-:-:14:22
+1.1:L2:I1:-:q8br:81:MYAUFBA1:36:20776:AI:SC:-:-:4|7.SN
+1.1:L2:O0:-:q8br:82:MYAUFC0J:37:954:AI:SC:-:-:4|13.36:0:WF:96:0:0:10240
+1.1:L2:I0:-:q8br:83:MYAUFHUW:44:7573:AI:SC:-:-:4
+1.1:L4:K1:-:q8br:84:MYAUFJ0V:46:1511:SN:SC:-:-:4|13.36:0:WF:96:0:0:10240
+1.1:L2:A0:-:q8br:85:MYAUFMY9:51:5090:SN:SC:-:-:4|13.36:0:WF:96:0:0:10240
