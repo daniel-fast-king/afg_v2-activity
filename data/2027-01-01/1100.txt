@@ -1,0 +1,37 @@
+#afg v1  codebook=1  app=2.0.0  window=2027-01-01 11:00 EAT  sealed=11:45
+
+@0716228850  name="Firaol Alemayehu"  nickname="Brave Lion 35"  campus="Main"  tg=8455011402  device=dxva8s5ptmy5qwrv3  batch=1798790896  lines=4  uid=u57a47
+1.1:L2:A2:-:ceei:102:MYCPH0XR:0:198290:SN:SC:-:-:4:RS|13.16:0:4G:93:0:0:10240
+1.1:L2:A0:-:ceei:103:MYCPHWS9:41:41274:SN:SC:-:-:4|13.16:0:4G:93:0:0:10240
+1.1:L2:A2:-:ceei:104:MYCPNIDJ:0:261262:SN:SC:-:-:4:RS|13.16:0:4G:93:0:0:10240
+1.1:L2:A0:-:ceei:105:MYCPNM4E:5:4855:SN:SC:-:-:4|13.16:0:4G:93:0:0:10240
+
+@0716228850  name="Firaol Alemayehu"  nickname="Brave Lion 35"  campus="Main"  tg=8455011402  device=dxva8s5ptmy5qwrv3  batch=1798790905  lines=4  uid=u57a47
+1.1:L2:A2:-:ceei:106:MYCPNNFO:0:1702:SN:SC:-:-:4:RS|13.16:0:4G:93:0:0:10240
+1.1:L2:A0:-:ceei:107:MYCPNPOY:3:2926:SN:SC:-:-:4|13.16:0:4G:93:0:0:10240
+1.1:L2:A2:-:ceei:108:MYCPNQIY:0:1080:SN:SC:-:-:4:RS|13.16:0:4G:93:0:0:10240
+1.1:L2:A0:-:ceei:109:MYCPNTMS:4:4026:SN:SC:-:-:4|13.16:0:4G:93:0:0:10240
+
+@0716228850  name="Firaol Alemayehu"  nickname="Brave Lion 35"  campus="Main"  tg=8455011402  device=dxva8s5ptmy5qwrv3  batch=1798790909  lines=3  uid=u57a47
+1.1:L2:A2:-:ceei:110:MYCPNUMN:0:1291:SN:SC:-:-:4:RS|13.16:0:4G:93:0:0:10240
+1.1:L2:S1:-:ceei:111:MYCPNW65:2:1998:SN:SC:-:-:4|3.LO5:17:29:c5.1:-:-:55:58:-:-:567812:37:map.1:c5.2:29:-:-:-:-:-:PG:-:-:MYCOVX49:572441|4.-:-:17:59
+1.1:L2:A0:-:ceei:112:MYCPNWQ2:3:717:SN:SC:-:-:4|13.16:0:4G:93:0:0:10240
+
+@0716228850  name="Firaol Alemayehu"  nickname="Brave Lion 35"  campus="Main"  tg=8455011402  device=dxva8s5ptmy5qwrv3  batch=1798790916  lines=3  uid=u57a47
+1.1:L2:A2:-:ceei:113:MYCPNXHK:0:990:SN:SC:-:-:4:RS|13.16:0:4G:93:0:0:10240
+1.1:L2:P1:-:ceei:114:MYCPNYVK:2:1800:SN:SC:-:-:4|3.LO5:21:29:cheat.1:-:-:71:71:-:-:3488:38:map.1:cheat.1:29:-:-:-:-:-:PG:-:-:MYCPNYV1:3488|4.-:-:18:62
+1.1:L2:A0:-:ceei:115:MYCPO29B:6:4383:SN:SC:-:-:4|13.16:0:4G:93:0:0:10240
+
+@0716228850  name="Firaol Alemayehu"  nickname="Brave Lion 35"  campus="Main"  tg=8455011402  device=dxva8s5ptmy5qwrv3  batch=1798790959  lines=6  uid=u57a47
+1.1:L2:A2:-:ceei:116:MYCPO30D:0:974:SN:SC:-:-:4:RS|13.16:0:4G:93:0:0:10240
+1.1:L2:A0:-:ceei:117:MYCPO6NA:5:4713:SN:SC:-:-:4|13.15:0:4G:93:0:0:10240
+1.1:L2:A2:-:ceei:118:MYCPO7F8:0:1006:SN:SC:-:-:4:RS|13.15:0:4G:93:0:0:10240
+1.1:L2:S1:-:ceei:119:MYCPO8C0:1:1180:SN:SC:-:-:4|3.LO5:17:29:c5.1:-:-:55:71:-:-:12274:38:map.1:c5.2:31:-:-:-:-:-:PG:-:-:MYCOVX49:584715|4.-:-:18:62
+1.1:L2:S1:-:ceei:120:MYCPOPI7:23:22255:SN:SC:-:-:4|3.LO5:17:29:c5.2:-:-:56:71:-:-:22256:38:map.1:c5.3:32:-:-:-:-:-:PG:-:-:MYCOVX49:606971|4.-:-:18:62
+1.1:L2:A0:-:ceei:121:MYCPOYSG:35:12033:SN:SC:-:-:4|13.15:0:4G:93:0:0:10240
+
+@0716228850  name="Firaol Alemayehu"  nickname="Brave Lion 35"  campus="Main"  tg=8455011402  device=dxva8s5ptmy5qwrv3  batch=1798791514  lines=4  uid=u57a47
+1.1:L2:A2:-:ceei:122:MYCPOZEY:0:810:SN:SC:-:-:4:RS|13.15:0:4G:93:0:0:10240
+1.1:L2:A0:-:ceei:123:MYCPP176:2:2312:SN:SC:-:-:4|13.15:0:4G:93:0:0:10240
+1.1:L2:A2:-:ceei:124:MYCQ0R77:0:546913:SN:SC:-:-:4:RS|13.15:0:4G:93:0:0:10240
+1.1:L2:A0:-:ceei:125:MYCQ0VC2:5:5359:SN:SC:-:-:4|13.15:0:4G:93:0:0:10240
