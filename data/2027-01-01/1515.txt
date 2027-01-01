@@ -1,0 +1,18 @@
+#afg v1  codebook=1  app=2.0.0  window=2027-01-01 15:15 EAT  sealed=16:00
+
+@0707354495  name="Hirko misa"  nickname="Bright Zebra 97"  campus="Abaya"  tg=7843970145  device=d43fhwt2ymycweooe  batch=1798806429  lines=4  uid=uf5f0b
+1.1:L1:A1:-:xufu:1:MYCYWGCY:0:132:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:0:0:0:0|12.-:Lenovo L19041:WV:AN:9:2.0.0:-:360:780:20:PT:Africa/Addis_Ababa:180:en-US:138:20:8:20270101:20270101:yhgp|13.-:-:4G:100:0:0
+1.1:L2:N1:-:xufu:2:MYCYWGDE:0:16:LG:-:-:-:1
+1.1:L2:N1:-:xufu:3:MYCYWIJ0:3:2794:MT:LG:-:-:1
+1.1:L2:A0:-:xufu:4:MYCYWK8D:5:2209:LG:LG:-:-:1|13.63:0:4G:100:0:0:14662
+
+@0707354495  name="Hirko misa"  nickname="Bright Zebra 97"  campus="Abaya"  tg=7843970145  device=d43fhwt2ymycweooe  batch=1798806472  lines=4  uid=uf5f0b
+1.1:L2:A2:-:xufu:5:MYCYWZTG:0:20199:LG:LG:-:-:1:RS|13.63:0:4G:100:0:0:14662
+1.1:L4:K1:-:xufu:6:MYCYX3EW:5:4660:LG:LG:-:-:1|13.63:0:4G:100:0:0:14662
+1.1:L2:N1:-:xufu:7:MYCYXFBK:20:15432:MT:LG:-:-:1
+1.1:L2:A0:-:xufu:8:MYCYXGSD:22:1901:LG:LG:-:-:1|13.63:0:4G:100:0:0:14662
+
+@0707354495  name="Hirko misa"  nickname="Bright Zebra 97"  campus="Abaya"  tg=7843970145  device=d43fhwt2ymycweooe  batch=1798806502  lines=3  uid=uf5f0b
+1.1:L2:A2:-:xufu:9:MYCYY2H6:0:28109:LG:LG:-:-:1:RS|13.63:0:4G:100:0:0:14662
+1.1:L2:N1:-:xufu:10:MYCYY2T3:0:429:MT:LG:-:-:1
+1.1:L2:A0:-:xufu:11:MYCYY416:2:1587:LG:LG:-:-:1|13.63:0:4G:100:0:0:14662
