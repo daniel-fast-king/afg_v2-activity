@@ -1,0 +1,22 @@
+#afg v1  codebook=1  app=2.0.0  window=2027-01-01 22:45 EAT  sealed=23:30
+
+@0986833285  name="Singita Degefa"  nickname="Bright Falcon 46"  campus="Main"  tg=8444738036  device=db2j20vlemy4rjf9c  batch=1798833047  lines=3  uid=u8ffe7
+1.1:L2:A2:-:0c1n:36:MYDEPMFI:0:963395:SN:SC:-:-:4:RS|13.54:0:WF:97:0:0:10240
+1.1:L4:K1:-:0c1n:37:MYDEPOOK:3:2918:SN:SC:-:-:4|13.52:0:WF:97:0:0:10240
+1.1:L2:A0:-:0c1n:38:MYDER2N9:68:64753:SN:SC:-:-:4|13.52:0:WF:97:0:0:10240
+
+@0986833285  name="Singita Degefa"  nickname="Bright Falcon 46"  campus="Main"  tg=8444738036  device=db2j20vlemy4rjf9c  batch=1798833464  lines=8  uid=u8ffe7
+1.1:L2:A2:-:0c1n:39:MYDEZQFT:0:404084:SN:SC:-:-:4:RS|13.52:0:WF:97:0:0:10240
+1.1:L2:O1:-:0c1n:40:MYDEZQHQ:0:69:SN:SC:-:-:4|13.52:0:WF:97:0:0:10240
+1.1:L2:O0:-:0c1n:41:MYDEZQHX:0:7:SN:SC:-:-:4|13.52:0:WF:97:0:0:10240
+1.1:L2:N1:-:0c1n:42:MYDEZRFN:1:1214:SC:SN:-:-:3
+1.1:L2:N1:-:0c1n:43:MYDEZSY7:3:1964:LB:SC:-:-:2
+1.1:L2:N1:-:0c1n:44:MYDEZXEV:9:5784:LS:LB:-:-:3
+1.1:L2:N1:-:0c1n:45:MYDEZYP8:11:1669:LB:LS:-:-:2
+1.1:L2:A0:-:0c1n:46:MYDF0088:13:1980:LB:LS:-:-:2|13.51:0:WF:97:0:0:10240
+
+@0986833285  name="Singita Degefa"  nickname="Bright Falcon 46"  campus="Main"  tg=8444738036  device=db2j20vlemy4rjf9c  batch=1798833543  lines=4  uid=u8ffe7
+1.1:L2:A2:-:0c1n:47:MYDF1GZ5:0:68361:LB:LS:-:-:2:RS|13.51:0:WF:97:0:0:10240
+1.1:L2:A0:-:0c1n:48:MYDF1KN9:5:4756:LB:LS:-:-:2|13.51:0:WF:97:0:0:10240
+1.1:L2:A2:-:0c1n:49:MYDF1L78:0:719:LB:LS:-:-:2:RS|13.51:0:WF:97:0:0:10240
+1.1:L2:A0:-:0c1n:50:MYDF1PF2:5:5466:LB:LS:-:-:2|13.51:0:WF:97:0:0:10240
