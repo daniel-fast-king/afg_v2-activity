@@ -1,0 +1,26 @@
+#afg v1  codebook=1  app=2.0.0  window=2027-01-02 09:00 EAT  sealed=09:45
+
+@0973408906  name="Etsubdink Atkilt"  nickname="Brave Ibex 52"  campus="Main"  tg=8960609726  device=do7o7j90emy4qom3u  batch=1798890959  lines=6  suspect=1  uid=uebd56
+1.1:L1:A1:-:gvu2:1:MYED7ELJ:0:167:-:-:-:-:0:DO|6.-:-:-:-:-:-:-:3:0:1:4|12.-:SM-A107F:WV:AN:10:2.0.0:-:412:869:18:PT:Africa/Addis_Ababa:180:en-GB:159:20:8:20261226:20261226:5tch|13.-:-:NO:100:0:1
+1.1:L2:N1:-:gvu2:2:MYED7EMR:0:44:HM:-:-:-:1
+1.1:L2:S1:-:gvu2:3:MYED7S8A:18:17623:HM:-:-:-:1|3.-:-:-:-:-:56:9:9:DN:139:17615:-:-:-:-:-:-:HE:7:-:-:822:1430
+1.1:L4:K1:-:gvu2:4:MYED81MR:30:12185:HM:-:-:-:1|13.41:0:NO:100:0:1:10240
+1.1:L2:S1:-:gvu2:5:MYED8AYI:42:12087:HM:-:-:-:1|3.-:-:-:-:-:377:62:62:DN:497:24279:-:-:-:-:-:-:HE:F:-:-:822:1430
+1.1:L2:A0:-:gvu2:6:MYED8BGU:43:660:HM:-:-:-:1|13.41:0:NO:100:0:1:10240
+
+@0973408906  name="Etsubdink Atkilt"  nickname="Brave Ibex 52"  campus="Main"  tg=8960609726  device=do7o7j90emy4qom3u  batch=1798891070  lines=5  suspect=1  uid=uebd56
+1.1:L2:A2:-:gvu2:7:MYEDA88G:0:89122:HM:-:-:-:1:RS|13.41:0:NO:100:0:1:10240
+1.1:L2:N1:-:gvu2:8:MYEDA98I:1:1298:EX:HM:-:-:2
+1.1:L2:N1:-:gvu2:9:MYEDAEDP:8:6667:TS:EX:-:-:3
+1.1:L2:Q6:-:gvu2:10:MYEDAJ2F:14:6074:TS:EX:-:-:3|5.-:x0:1:21:-:-:-:-:-:-:-:1:-:-:-:-:-:-:-:NT:-:-:MA
+1.1:L2:A0:-:gvu2:11:MYEDAPJV:22:8404:TS:EX:-:-:3|13.41:0:NO:100:0:1:10240
+
+@0973408906  name="Etsubdink Atkilt"  nickname="Brave Ibex 52"  campus="Main"  tg=8960609726  device=do7o7j90emy4qom3u  batch=1798891465  lines=8  suspect=1  uid=uebd56
+1.1:L2:A2:-:gvu2:12:MYEDITEM:0:378243:TS:EX:-:-:3:RS|13.41:0:NO:100:0:1:10240
+1.1:L2:Q1:-:gvu2:13:MYEDIVGE:3:2656:TS:EX:-:-:3|5.-:x1:2:21:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:NT:-:-:MA
+1.1:L2:Q4:-:gvu2:14:MYEDIVGF:3:1:TS:EX:-:-:3|5.-:x1:2:21:-:-:1:-:1:-:-:-:-:-:-:-:-:-:-:NT:-:-:MA
+1.1:L2:Q6:-:gvu2:15:MYEDIX14:5:2041:TS:EX:-:-:3|5.-:x1:2:21:-:-:-:-:-:-:-:1:-:-:-:-:-:-:-:NT:-:-:MA
+1.1:L4:K1:-:gvu2:16:MYEDIZ5E:7:2746:TS:EX:-:-:3|13.40:0:NO:100:0:1:10240
+1.1:L2:Q1:-:gvu2:17:MYEDJ2Z0:12:4954:TS:EX:-:-:3|5.-:x2:3:21:-:-:-:-:-:-:-:-:-:-:-:-:-:-:-:NT:-:-:MA
+1.1:L2:Q4:-:gvu2:18:MYEDJ2Z0:12:0:TS:EX:-:-:3|5.-:x2:3:21:-:-:0:-:1:-:-:-:-:-:-:-:-:-:-:NT:-:-:MA
+1.1:L2:A0:-:gvu2:19:MYEDJ5TD:16:3685:TS:EX:-:-:3|13.40:0:NO:100:0:1:10240
