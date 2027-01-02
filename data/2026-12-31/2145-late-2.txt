@@ -1,0 +1,11 @@
+#afg v1  codebook=1  app=2.0.0  window=2026-12-31 21:45 EAT  sealed=07:30  late=2
+
+@0716282635  name="Zemenu berako"  nickname="Lucky Falcon 59"  campus="Main"  tg=8663762417  device=ds80p72zpmy4pqtw9  batch=1798743291  lines=3  uid=u22469
+1.1:L2:A2:-:833a:10:MYBX9XEJ:0:1508452:PC:EX:-:-:3:RS|13.29:0:NO:94:0:1:10240
+1.1:L4:K1:-:833a:11:MYBX9ZCB:3:2512:PC:EX:-:-:3|13.26:0:NO:94:0:1:10240
+1.1:L2:A0:-:833a:12:MYBXBA6K:63:60705:PC:EX:-:-:3|13.26:0:NO:94:0:1:10240
+
+@0716282635  name="Zemenu berako"  nickname="Lucky Falcon 59"  campus="Main"  tg=8663762417  device=ds80p72zpmy4pqtw9  batch=1798743607  lines=3  uid=u22469
+1.1:L2:A2:-:833a:13:MYBXBOQF:0:18859:PC:EX:-:-:3:RS|13.26:0:NO:94:0:1:10240
+1.1:L4:K1:-:833a:14:MYBXCJXT:40:40442:PC:EX:-:-:3|13.25:0:NO:94:0:1:10240
+1.1:L2:A0:-:833a:15:MYBXI2KO:298:257431:PC:EX:-:-:3|13.25:0:NO:94:0:1:10240
